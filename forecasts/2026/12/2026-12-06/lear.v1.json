@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "model": "lear",
+  "model_version": "1",
+  "model_description": "LEAR (Lago et al. 2021): per-hour lasso autoregression on prices of t-h..t-h-2 and t-7, weekday and holiday dummies; asinh transform; windows 182/364/728 days.",
+  "issue_date": "2026-12-06",
+  "issued_at_utc": "2026-12-06T07:55:18+00:00",
+  "issued_at_local": "2026-12-06T08:55:18+01:00",
+  "target_dates": [
+    "2026-12-07",
+    "2026-12-08"
+  ],
+  "n_rows": 192,
+  "data_cutoffs": {
+    "smard:4169:DE-LU:quarterhour": {
+      "description": "Day-ahead price DE-LU (EUR/MWh)",
+      "fetched_at_utc": "2026-12-06T07:55:18+00:00",
+      "information_cutoff_utc": "2026-12-06T23:00:00+00:00",
+      "last_value_used_utc": "2026-12-06T22:45:00+00:00",
+      "last_value_available_utc": "2026-12-06T22:45:00+00:00",
+      "first_value_used_utc": "2022-12-31T23:00:00+00:00",
+      "n_values_used": 137856,
+      "archive_last_value_utc": "2026-12-06T22:45:00+00:00",
+      "attribution": "Bundesnetzagentur | SMARD.de"
+    }
+  },
+  "package_version": "0.1.0",
+  "code_commit": "7908ea9575f3235679d71a5f64541450130e71bc",
+  "workflow_run_url": "https://github.com/tojacob03/Prognosebuch/actions/runs/47625188372",
+  "parquet_sha256": "6a525f5ae184df1de59388e1c3000356ba897c45643e1ea036782fa9291c2657",
+  "cheapest_windows": {
+    "method": "scenario-errors.v1",
+    "window_hours": 3,
+    "near_eur_mwh": 5.0,
+    "by_target": {
+      "2026-12-07": {
+        "start_utc": "2026-12-07T01:00:00+00:00",
+        "end_utc": "2026-12-07T04:00:00+00:00",
+        "start_local": "2026-12-07T02:00:00+01:00",
+        "end_local": "2026-12-07T05:00:00+01:00",
+        "expected_mean_eur_mwh": 230.51,
+        "day_mean_eur_mwh": 320.55,
+        "p_cheapest": 0.317,
+        "p_near": 0.817,
+        "n_scenarios": 60,
+        "most_likely": [
+          {
+            "start_utc": "2026-12-07T01:00:00+00:00",
+            "end_utc": "2026-12-07T04:00:00+00:00",
+            "start_local": "2026-12-07T02:00:00+01:00",
+            "end_local": "2026-12-07T05:00:00+01:00",
+            "p_cheapest": 0.317
+          },
+          {
+            "start_utc": "2026-12-07T20:00:00+00:00",
+            "end_utc": "2026-12-07T23:00:00+00:00",
+            "start_local": "2026-12-07T21:00:00+01:00",
+            "end_local": "2026-12-08T00:00:00+01:00",
+            "p_cheapest": 0.15
+          },
+          {
+            "start_utc": "2026-12-07T01:15:00+00:00",
+            "end_utc": "2026-12-07T04:15:00+00:00",
+            "start_local": "2026-12-07T02:15:00+01:00",
+            "end_local": "2026-12-07T05:15:00+01:00",
+            "p_cheapest": 0.1
+          }
+        ]
+      },
+      "2026-12-08": {
+        "start_utc": "2026-12-08T01:30:00+00:00",
+        "end_utc": "2026-12-08T04:30:00+00:00",
+        "start_local": "2026-12-08T02:30:00+01:00",
+        "end_local": "2026-12-08T05:30:00+01:00",
+        "expected_mean_eur_mwh": 209.24,
+        "day_mean_eur_mwh": 277.41,
+        "p_cheapest": 0.133,
+        "p_near": 0.733,
+        "n_scenarios": 60,
+        "most_likely": [
+          {
+            "start_utc": "2026-12-08T20:00:00+00:00",
+            "end_utc": "2026-12-08T23:00:00+00:00",
+            "start_local": "2026-12-08T21:00:00+01:00",
+            "end_local": "2026-12-09T00:00:00+01:00",
+            "p_cheapest": 0.333
+          },
+          {
+            "start_utc": "2026-12-08T01:00:00+00:00",
+            "end_utc": "2026-12-08T04:00:00+00:00",
+            "start_local": "2026-12-08T02:00:00+01:00",
+            "end_local": "2026-12-08T05:00:00+01:00",
+            "p_cheapest": 0.2
+          },
+          {
+            "start_utc": "2026-12-08T01:30:00+00:00",
+            "end_utc": "2026-12-08T04:30:00+00:00",
+            "start_local": "2026-12-08T02:30:00+01:00",
+            "end_local": "2026-12-08T05:30:00+01:00",
+            "p_cheapest": 0.133
+          }
+        ]
+      }
+    }
+  }
+}
