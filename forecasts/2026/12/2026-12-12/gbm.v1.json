@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "model": "gbm",
+  "model_version": "1",
+  "model_description": "Gradient boosting with quantile loss (P10/P50/P90) on Open-Meteo weather forecasts (lead h+1 days), lagged prices and calendar; re-estimated weekly.",
+  "issue_date": "2026-12-12",
+  "issued_at_utc": "2026-12-12T07:55:18+00:00",
+  "issued_at_local": "2026-12-12T08:55:18+01:00",
+  "target_dates": [
+    "2026-12-13",
+    "2026-12-14"
+  ],
+  "n_rows": 192,
+  "data_cutoffs": {
+    "smard:4169:DE-LU:quarterhour": {
+      "description": "Day-ahead price DE-LU (EUR/MWh)",
+      "fetched_at_utc": "2026-12-12T07:55:18+00:00",
+      "information_cutoff_utc": "2026-12-12T23:00:00+00:00",
+      "last_value_used_utc": "2026-12-12T22:45:00+00:00",
+      "last_value_available_utc": "2026-12-12T22:45:00+00:00",
+      "first_value_used_utc": "2022-12-31T23:00:00+00:00",
+      "n_values_used": 138432,
+      "archive_last_value_utc": "2026-12-12T22:45:00+00:00",
+      "attribution": "Bundesnetzagentur | SMARD.de"
+    },
+    "open-meteo:icon_seamless:previous-runs": {
+      "description": "Weather forecasts (wind, solar, temperature), aggregated over 12 points; D+1 uses lead 2 days, D+2 lead 3 days",
+      "fetched_at_utc": "2026-12-12T07:55:18+00:00",
+      "information_cutoff_utc": "2026-12-12T07:45:00+00:00",
+      "last_available_at_utc": "2026-12-12T07:00:00+00:00",
+      "lead_2_days_last_valid_utc": "2026-12-14T01:00:00+00:00",
+      "lead_3_days_last_valid_utc": "2026-12-14T23:00:00+00:00",
+      "n_values_used": 49418,
+      "attribution": "Weather data by Open-Meteo.com (CC BY 4.0)"
+    }
+  },
+  "package_version": "0.1.0",
+  "code_commit": "5525f421b6e302dd818b037c4193bec3683614cc",
+  "workflow_run_url": "https://github.com/tojacob03/Prognosebuch/actions/runs/48949464027",
+  "parquet_sha256": "d101fd1e07f7be09551406d13d1f987d3f259d8beac9e9e641bd15569bbf188b",
+  "cheapest_windows": {
+    "method": "scenario-errors.v1",
+    "window_hours": 3,
+    "near_eur_mwh": 5.0,
+    "by_target": {
+      "2026-12-13": {
+        "start_utc": "2026-12-13T10:30:00+00:00",
+        "end_utc": "2026-12-13T13:30:00+00:00",
+        "start_local": "2026-12-13T11:30:00+01:00",
+        "end_local": "2026-12-13T14:30:00+01:00",
+        "expected_mean_eur_mwh": 186.88,
+        "day_mean_eur_mwh": 210.15,
+        "p_cheapest": 0.2,
+        "p_near": 0.55,
+        "n_scenarios": 60,
+        "most_likely": [
+          {
+            "start_utc": "2026-12-13T10:30:00+00:00",
+            "end_utc": "2026-12-13T13:30:00+00:00",
+            "start_local": "2026-12-13T11:30:00+01:00",
+            "end_local": "2026-12-13T14:30:00+01:00",
+            "p_cheapest": 0.2
+          },
+          {
+            "start_utc": "2026-12-13T10:00:00+00:00",
+            "end_utc": "2026-12-13T13:00:00+00:00",
+            "start_local": "2026-12-13T11:00:00+01:00",
+            "end_local": "2026-12-13T14:00:00+01:00",
+            "p_cheapest": 0.1
+          },
+          {
+            "start_utc": "2026-12-13T10:15:00+00:00",
+            "end_utc": "2026-12-13T13:15:00+00:00",
+            "start_local": "2026-12-13T11:15:00+01:00",
+            "end_local": "2026-12-13T14:15:00+01:00",
+            "p_cheapest": 0.083
+          }
+        ]
+      },
+      "2026-12-14": {
+        "start_utc": "2026-12-14T00:45:00+00:00",
+        "end_utc": "2026-12-14T03:45:00+00:00",
+        "start_local": "2026-12-14T01:45:00+01:00",
+        "end_local": "2026-12-14T04:45:00+01:00",
+        "expected_mean_eur_mwh": 231.61,
+        "day_mean_eur_mwh": 312.32,
+        "p_cheapest": 0.117,
+        "p_near": 0.95,
+        "n_scenarios": 60,
+        "most_likely": [
+          {
+            "start_utc": "2026-12-14T01:00:00+00:00",
+            "end_utc": "2026-12-14T04:00:00+00:00",
+            "start_local": "2026-12-14T02:00:00+01:00",
+            "end_local": "2026-12-14T05:00:00+01:00",
+            "p_cheapest": 0.533
+          },
+          {
+            "start_utc": "2026-12-14T00:45:00+00:00",
+            "end_utc": "2026-12-14T03:45:00+00:00",
+            "start_local": "2026-12-14T01:45:00+01:00",
+            "end_local": "2026-12-14T04:45:00+01:00",
+            "p_cheapest": 0.117
+          },
+          {
+            "start_utc": "2026-12-14T00:00:00+00:00",
+            "end_utc": "2026-12-14T03:00:00+00:00",
+            "start_local": "2026-12-14T01:00:00+01:00",
+            "end_local": "2026-12-14T04:00:00+01:00",
+            "p_cheapest": 0.083
+          }
+        ]
+      }
+    }
+  }
+}
