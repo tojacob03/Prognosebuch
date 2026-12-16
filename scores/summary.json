@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-16T07:46:05+00:00",
-  "latest_target_date": "2026-12-16",
+  "generated_at_utc": "2026-12-16T13:50:18+00:00",
+  "latest_target_date": "2026-12-17",
   "reference_model": "naive_similar_day.v1",
   "definitions": {
     "error": "actual - q50 (EUR/MWh)",
@@ -12,9 +12,9 @@
   },
   "windows": {
     "7d": {
-      "from": "2026-12-10",
-      "to": "2026-12-16",
-      "spike_threshold_eur_mwh": 211.94,
+      "from": "2026-12-11",
+      "to": "2026-12-17",
+      "spike_threshold_eur_mwh": 212.46,
       "models": [
         {
           "model": "gbm.v1",
@@ -23,19 +23,19 @@
           "days_forecast": 7,
           "all": {
             "n_slots": 672,
-            "mae": 51.037,
-            "rmse": 60.576,
-            "pinball": 16.264,
-            "coverage_80": 0.756,
-            "skill_mae": 0.1875
+            "mae": 38.474,
+            "rmse": 45.445,
+            "pinball": 12.405,
+            "coverage_80": 0.891,
+            "skill_mae": 0.4065
           },
           "weekday": {
             "n_slots": 480,
-            "mae": 46.797,
-            "rmse": 59.035,
-            "pinball": 16.293,
-            "coverage_80": 0.748,
-            "skill_mae": 0.0348
+            "mae": 29.209,
+            "rmse": 35.202,
+            "pinball": 10.892,
+            "coverage_80": 0.938,
+            "skill_mae": 0.4307
           },
           "weekend": {
             "n_slots": 192,
@@ -55,11 +55,11 @@
           },
           "price_spike": {
             "n_slots": 68,
-            "mae": 29.656,
-            "rmse": 43.361,
-            "pinball": 13.487,
-            "coverage_80": 0.868,
-            "skill_mae": 0.7876
+            "mae": 16.415,
+            "rmse": 24.074,
+            "pinball": 10.57,
+            "coverage_80": 1.0,
+            "skill_mae": 0.8864
           }
         },
         {
@@ -69,19 +69,19 @@
           "days_forecast": 7,
           "all": {
             "n_slots": 672,
-            "mae": 75.396,
-            "rmse": 86.142,
-            "pinball": 24.84,
-            "coverage_80": 0.484,
-            "skill_mae": 0.0222
+            "mae": 63.807,
+            "rmse": 77.396,
+            "pinball": 21.08,
+            "coverage_80": 0.626,
+            "skill_mae": 0.0603
           },
           "weekday": {
             "n_slots": 480,
-            "mae": 67.561,
-            "rmse": 80.76,
-            "pinball": 22.173,
-            "coverage_80": 0.608,
-            "skill_mae": 0.0137
+            "mae": 51.337,
+            "rmse": 67.229,
+            "pinball": 16.909,
+            "coverage_80": 0.808,
+            "skill_mae": 0.0768
           },
           "weekend": {
             "n_slots": 192,
@@ -101,11 +101,11 @@
           },
           "price_spike": {
             "n_slots": 68,
-            "mae": 93.298,
-            "rmse": 98.459,
-            "pinball": 25.834,
-            "coverage_80": 0.779,
-            "skill_mae": 0.3677
+            "mae": 86.029,
+            "rmse": 94.653,
+            "pinball": 24.361,
+            "coverage_80": 0.926,
+            "skill_mae": 0.3894
           }
         },
         {
@@ -115,19 +115,19 @@
           "days_forecast": 7,
           "all": {
             "n_slots": 672,
-            "mae": 21.004,
-            "rmse": 26.777,
-            "pinball": 7.965,
-            "coverage_80": 0.836,
-            "skill_mae": 0.6656
+            "mae": 21.323,
+            "rmse": 26.564,
+            "pinball": 7.85,
+            "coverage_80": 0.879,
+            "skill_mae": 0.6711
           },
           "weekday": {
             "n_slots": 480,
-            "mae": 22.083,
-            "rmse": 28.247,
-            "pinball": 8.133,
-            "coverage_80": 0.833,
-            "skill_mae": 0.5445
+            "mae": 22.529,
+            "rmse": 27.963,
+            "pinball": 7.971,
+            "coverage_80": 0.894,
+            "skill_mae": 0.5609
           },
           "weekend": {
             "n_slots": 192,
@@ -147,11 +147,11 @@
           },
           "price_spike": {
             "n_slots": 68,
-            "mae": 22.908,
-            "rmse": 29.394,
-            "pinball": 8.954,
-            "coverage_80": 0.868,
-            "skill_mae": 0.8359
+            "mae": 23.795,
+            "rmse": 29.405,
+            "pinball": 9.167,
+            "coverage_80": 0.926,
+            "skill_mae": 0.8353
           }
         },
         {
@@ -161,19 +161,19 @@
           "days_forecast": 7,
           "all": {
             "n_slots": 672,
-            "mae": 42.356,
-            "rmse": 54.311,
-            "pinball": 16.526,
-            "coverage_80": 0.682,
-            "skill_mae": 0.4507
+            "mae": 32.463,
+            "rmse": 38.775,
+            "pinball": 12.394,
+            "coverage_80": 0.787,
+            "skill_mae": 0.5219
           },
           "weekday": {
             "n_slots": 480,
-            "mae": 48.239,
-            "rmse": 60.734,
-            "pinball": 18.915,
-            "coverage_80": 0.579,
-            "skill_mae": 0.2958
+            "mae": 34.389,
+            "rmse": 40.792,
+            "pinball": 13.13,
+            "coverage_80": 0.727,
+            "skill_mae": 0.3816
           },
           "weekend": {
             "n_slots": 192,
@@ -193,11 +193,11 @@
           },
           "price_spike": {
             "n_slots": 68,
-            "mae": 57.243,
-            "rmse": 72.581,
-            "pinball": 22.169,
-            "coverage_80": 0.559,
-            "skill_mae": 0.612
+            "mae": 38.457,
+            "rmse": 47.252,
+            "pinball": 15.084,
+            "coverage_80": 0.721,
+            "skill_mae": 0.7271
           }
         },
         {
@@ -207,19 +207,19 @@
           "days_forecast": 7,
           "all": {
             "n_slots": 672,
-            "mae": 30.944,
-            "rmse": 41.526,
-            "pinball": 10.934,
-            "coverage_80": 0.927,
-            "skill_mae": 0.5074
+            "mae": 32.961,
+            "rmse": 42.931,
+            "pinball": 11.241,
+            "coverage_80": 0.926,
+            "skill_mae": 0.4916
           },
           "weekday": {
             "n_slots": 480,
-            "mae": 29.811,
-            "rmse": 41.441,
-            "pinball": 10.734,
-            "coverage_80": 0.95,
-            "skill_mae": 0.3851
+            "mae": 32.633,
+            "rmse": 43.398,
+            "pinball": 11.164,
+            "coverage_80": 0.948,
+            "skill_mae": 0.3639
           },
           "weekend": {
             "n_slots": 192,
@@ -239,11 +239,11 @@
           },
           "price_spike": {
             "n_slots": 68,
-            "mae": 60.364,
-            "rmse": 78.579,
-            "pinball": 18.408,
+            "mae": 65.211,
+            "rmse": 79.991,
+            "pinball": 19.079,
             "coverage_80": 0.676,
-            "skill_mae": 0.5676
+            "skill_mae": 0.5486
           }
         },
         {
@@ -253,19 +253,19 @@
           "days_forecast": 7,
           "all": {
             "n_slots": 672,
-            "mae": 37.654,
-            "rmse": 50.862,
-            "pinball": 13.687,
-            "coverage_80": 0.957,
-            "skill_mae": 0.5117
+            "mae": 28.446,
+            "rmse": 35.897,
+            "pinball": 11.931,
+            "coverage_80": 0.993,
+            "skill_mae": 0.5811
           },
           "weekday": {
             "n_slots": 480,
-            "mae": 43.174,
-            "rmse": 56.922,
-            "pinball": 14.689,
-            "coverage_80": 0.94,
-            "skill_mae": 0.3697
+            "mae": 30.282,
+            "rmse": 37.714,
+            "pinball": 12.231,
+            "coverage_80": 0.99,
+            "skill_mae": 0.4554
           },
           "weekend": {
             "n_slots": 192,
@@ -285,11 +285,11 @@
           },
           "price_spike": {
             "n_slots": 68,
-            "mae": 38.338,
-            "rmse": 47.869,
-            "pinball": 15.469,
+            "mae": 31.685,
+            "rmse": 38.872,
+            "pinball": 14.468,
             "coverage_80": 1.0,
-            "skill_mae": 0.7402
+            "skill_mae": 0.7751
           }
         },
         {
@@ -299,17 +299,17 @@
           "days_forecast": 7,
           "all": {
             "n_slots": 672,
-            "mae": 62.812,
-            "rmse": 91.065,
-            "pinball": 20.622,
+            "mae": 64.828,
+            "rmse": 91.714,
+            "pinball": 20.948,
             "coverage_80": 0.841,
             "skill_mae": 0.0
           },
           "weekday": {
             "n_slots": 480,
-            "mae": 48.483,
-            "rmse": 86.054,
-            "pinball": 18.783,
+            "mae": 51.306,
+            "rmse": 87.013,
+            "pinball": 19.24,
             "coverage_80": 0.898,
             "skill_mae": 0.0
           },
@@ -331,9 +331,9 @@
           },
           "price_spike": {
             "n_slots": 68,
-            "mae": 139.614,
-            "rmse": 193.603,
-            "pinball": 51.358,
+            "mae": 144.461,
+            "rmse": 194.181,
+            "pinball": 52.256,
             "coverage_80": 0.529,
             "skill_mae": 0.0
           }
@@ -345,18 +345,18 @@
           "days_forecast": 7,
           "all": {
             "n_slots": 672,
-            "mae": 77.11,
-            "rmse": 99.898,
-            "pinball": 24.089,
-            "coverage_80": 0.812,
+            "mae": 67.901,
+            "rmse": 93.173,
+            "pinball": 22.313,
+            "coverage_80": 0.857,
             "skill_mae": 0.0
           },
           "weekday": {
             "n_slots": 480,
-            "mae": 68.5,
-            "rmse": 98.827,
-            "pinball": 23.367,
-            "coverage_80": 0.833,
+            "mae": 55.608,
+            "rmse": 89.157,
+            "pinball": 20.88,
+            "coverage_80": 0.896,
             "skill_mae": 0.0
           },
           "weekend": {
@@ -377,9 +377,9 @@
           },
           "price_spike": {
             "n_slots": 68,
-            "mae": 147.549,
-            "rmse": 195.788,
-            "pinball": 53.678,
+            "mae": 140.896,
+            "rmse": 193.785,
+            "pinball": 52.672,
             "coverage_80": 0.559,
             "skill_mae": 0.0
           }
@@ -391,19 +391,19 @@
           "days_forecast": 7,
           "all": {
             "n_slots": 672,
-            "mae": 169.27,
-            "rmse": 237.719,
-            "pinball": 60.808,
-            "coverage_80": 0.649,
-            "skill_mae": -1.6949
+            "mae": 119.077,
+            "rmse": 166.379,
+            "pinball": 39.84,
+            "coverage_80": 0.757,
+            "skill_mae": -0.8368
           },
           "weekday": {
             "n_slots": 480,
-            "mae": 197.523,
-            "rmse": 273.696,
-            "pinball": 75.036,
-            "coverage_80": 0.537,
-            "skill_mae": -3.0741
+            "mae": 127.253,
+            "rmse": 185.876,
+            "pinball": 45.682,
+            "coverage_80": 0.69,
+            "skill_mae": -1.4803
           },
           "weekend": {
             "n_slots": 192,
@@ -423,11 +423,11 @@
           },
           "price_spike": {
             "n_slots": 68,
-            "mae": 293.778,
-            "rmse": 340.723,
-            "pinball": 113.895,
-            "coverage_80": 0.235,
-            "skill_mae": -1.1042
+            "mae": 210.765,
+            "rmse": 263.662,
+            "pinball": 78.676,
+            "coverage_80": 0.412,
+            "skill_mae": -0.459
           }
         },
         {
@@ -437,19 +437,19 @@
           "days_forecast": 7,
           "all": {
             "n_slots": 672,
-            "mae": 169.27,
-            "rmse": 237.719,
-            "pinball": 61.047,
-            "coverage_80": 0.632,
-            "skill_mae": -1.1952
+            "mae": 119.077,
+            "rmse": 166.379,
+            "pinball": 40.072,
+            "coverage_80": 0.741,
+            "skill_mae": -0.7537
           },
           "weekday": {
             "n_slots": 480,
-            "mae": 197.523,
-            "rmse": 273.696,
-            "pinball": 75.406,
-            "coverage_80": 0.515,
-            "skill_mae": -1.8836
+            "mae": 127.253,
+            "rmse": 185.876,
+            "pinball": 46.041,
+            "coverage_80": 0.667,
+            "skill_mae": -1.2884
           },
           "weekend": {
             "n_slots": 192,
@@ -469,11 +469,11 @@
           },
           "price_spike": {
             "n_slots": 68,
-            "mae": 293.778,
-            "rmse": 340.723,
-            "pinball": 114.405,
-            "coverage_80": 0.235,
-            "skill_mae": -0.991
+            "mae": 210.765,
+            "rmse": 263.662,
+            "pinball": 79.072,
+            "coverage_80": 0.412,
+            "skill_mae": -0.4959
           }
         }
       ],
@@ -621,8 +621,8 @@
       ]
     },
     "30d": {
-      "from": "2026-11-17",
-      "to": "2026-12-16",
+      "from": "2026-11-18",
+      "to": "2026-12-17",
       "spike_threshold_eur_mwh": 330.0,
       "models": [
         {
@@ -632,19 +632,19 @@
           "days_forecast": 30,
           "all": {
             "n_slots": 2880,
-            "mae": 54.541,
-            "rmse": 88.45,
-            "pinball": 18.875,
+            "mae": 54.176,
+            "rmse": 88.309,
+            "pinball": 18.804,
             "coverage_80": 0.782,
-            "skill_mae": 0.1179
+            "skill_mae": 0.1152
           },
           "weekday": {
             "n_slots": 2112,
-            "mae": 55.345,
-            "rmse": 96.816,
-            "pinball": 20.556,
+            "mae": 54.847,
+            "rmse": 96.641,
+            "pinball": 20.459,
             "coverage_80": 0.769,
-            "skill_mae": 0.1234
+            "skill_mae": 0.1199
           },
           "weekend": {
             "n_slots": 768,
@@ -678,19 +678,19 @@
           "days_forecast": 30,
           "all": {
             "n_slots": 2880,
-            "mae": 68.211,
-            "rmse": 102.905,
-            "pinball": 23.262,
+            "mae": 67.493,
+            "rmse": 102.634,
+            "pinball": 23.16,
             "coverage_80": 0.714,
-            "skill_mae": 0.0847
+            "skill_mae": 0.0716
           },
           "weekday": {
             "n_slots": 2112,
-            "mae": 73.248,
-            "rmse": 113.742,
-            "pinball": 25.411,
+            "mae": 72.269,
+            "rmse": 113.408,
+            "pinball": 25.271,
             "coverage_80": 0.707,
-            "skill_mae": 0.0894
+            "skill_mae": 0.073
           },
           "weekend": {
             "n_slots": 768,
@@ -724,19 +724,19 @@
           "days_forecast": 30,
           "all": {
             "n_slots": 2880,
-            "mae": 41.598,
-            "rmse": 86.919,
-            "pinball": 14.973,
-            "coverage_80": 0.806,
-            "skill_mae": 0.3272
+            "mae": 41.074,
+            "rmse": 86.426,
+            "pinball": 14.713,
+            "coverage_80": 0.818,
+            "skill_mae": 0.3292
           },
           "weekday": {
             "n_slots": 2112,
-            "mae": 48.203,
-            "rmse": 99.877,
-            "pinball": 17.526,
-            "coverage_80": 0.775,
-            "skill_mae": 0.2365
+            "mae": 47.488,
+            "rmse": 99.292,
+            "pinball": 17.171,
+            "coverage_80": 0.791,
+            "skill_mae": 0.2379
           },
           "weekend": {
             "n_slots": 768,
@@ -770,19 +770,19 @@
           "days_forecast": 30,
           "all": {
             "n_slots": 2880,
-            "mae": 65.847,
-            "rmse": 113.556,
-            "pinball": 22.6,
-            "coverage_80": 0.801,
-            "skill_mae": 0.1164
+            "mae": 65.316,
+            "rmse": 113.366,
+            "pinball": 22.51,
+            "coverage_80": 0.802,
+            "skill_mae": 0.1016
           },
           "weekday": {
             "n_slots": 2112,
-            "mae": 76.91,
-            "rmse": 130.156,
-            "pinball": 26.588,
-            "coverage_80": 0.735,
-            "skill_mae": 0.0439
+            "mae": 76.185,
+            "rmse": 129.93,
+            "pinball": 26.466,
+            "coverage_80": 0.737,
+            "skill_mae": 0.0227
           },
           "weekend": {
             "n_slots": 768,
@@ -816,19 +816,19 @@
           "days_forecast": 30,
           "all": {
             "n_slots": 2880,
-            "mae": 60.911,
-            "rmse": 110.376,
-            "pinball": 22.538,
-            "coverage_80": 0.779,
-            "skill_mae": 0.0149
+            "mae": 60.312,
+            "rmse": 110.118,
+            "pinball": 22.379,
+            "coverage_80": 0.789,
+            "skill_mae": 0.015
           },
           "weekday": {
             "n_slots": 2112,
-            "mae": 60.619,
-            "rmse": 110.972,
-            "pinball": 22.08,
-            "coverage_80": 0.781,
-            "skill_mae": 0.0398
+            "mae": 59.802,
+            "rmse": 110.622,
+            "pinball": 21.863,
+            "coverage_80": 0.794,
+            "skill_mae": 0.0403
           },
           "weekend": {
             "n_slots": 768,
@@ -862,19 +862,19 @@
           "days_forecast": 30,
           "all": {
             "n_slots": 2880,
-            "mae": 84.24,
-            "rmse": 145.024,
-            "pinball": 30.982,
-            "coverage_80": 0.797,
-            "skill_mae": -0.1304
+            "mae": 82.416,
+            "rmse": 144.267,
+            "pinball": 30.649,
+            "coverage_80": 0.807,
+            "skill_mae": -0.1336
           },
           "weekday": {
             "n_slots": 2112,
-            "mae": 76.545,
-            "rmse": 131.243,
-            "pinball": 27.241,
-            "coverage_80": 0.842,
-            "skill_mae": 0.0485
+            "mae": 74.057,
+            "rmse": 130.1,
+            "pinball": 26.787,
+            "coverage_80": 0.857,
+            "skill_mae": 0.05
           },
           "weekend": {
             "n_slots": 768,
@@ -908,17 +908,17 @@
           "days_forecast": 30,
           "all": {
             "n_slots": 2880,
-            "mae": 61.83,
-            "rmse": 104.368,
-            "pinball": 21.927,
+            "mae": 61.231,
+            "rmse": 104.096,
+            "pinball": 21.844,
             "coverage_80": 0.873,
             "skill_mae": 0.0
           },
           "weekday": {
             "n_slots": 2112,
-            "mae": 63.133,
-            "rmse": 114.262,
-            "pinball": 23.531,
+            "mae": 62.315,
+            "rmse": 113.922,
+            "pinball": 23.418,
             "coverage_80": 0.87,
             "skill_mae": 0.0
           },
@@ -954,18 +954,18 @@
           "days_forecast": 30,
           "all": {
             "n_slots": 2880,
-            "mae": 74.525,
-            "rmse": 121.447,
-            "pinball": 26.271,
-            "coverage_80": 0.879,
+            "mae": 72.701,
+            "rmse": 120.542,
+            "pinball": 25.985,
+            "coverage_80": 0.882,
             "skill_mae": 0.0
           },
           "weekday": {
             "n_slots": 2112,
-            "mae": 80.443,
-            "rmse": 135.333,
-            "pinball": 29.227,
-            "coverage_80": 0.864,
+            "mae": 77.956,
+            "rmse": 134.225,
+            "pinball": 28.836,
+            "coverage_80": 0.868,
             "skill_mae": 0.0
           },
           "weekend": {
@@ -1000,19 +1000,19 @@
           "days_forecast": 30,
           "all": {
             "n_slots": 2880,
-            "mae": 98.162,
-            "rmse": 153.216,
-            "pinball": 34.433,
-            "coverage_80": 0.808,
-            "skill_mae": -0.5876
+            "mae": 94.351,
+            "rmse": 150.651,
+            "pinball": 33.364,
+            "coverage_80": 0.826,
+            "skill_mae": -0.5409
           },
           "weekday": {
             "n_slots": 2112,
-            "mae": 112.675,
-            "rmse": 173.821,
-            "pinball": 40.392,
-            "coverage_80": 0.751,
-            "skill_mae": -0.7847
+            "mae": 107.479,
+            "rmse": 170.736,
+            "pinball": 38.934,
+            "coverage_80": 0.777,
+            "skill_mae": -0.7248
           },
           "weekend": {
             "n_slots": 768,
@@ -1046,19 +1046,19 @@
           "days_forecast": 30,
           "all": {
             "n_slots": 2880,
-            "mae": 98.162,
-            "rmse": 153.216,
-            "pinball": 34.57,
-            "coverage_80": 0.803,
-            "skill_mae": -0.3172
+            "mae": 94.351,
+            "rmse": 150.651,
+            "pinball": 33.468,
+            "coverage_80": 0.822,
+            "skill_mae": -0.2978
           },
           "weekday": {
             "n_slots": 2112,
-            "mae": 112.675,
-            "rmse": 173.821,
-            "pinball": 40.588,
-            "coverage_80": 0.745,
-            "skill_mae": -0.4007
+            "mae": 107.479,
+            "rmse": 170.736,
+            "pinball": 39.086,
+            "coverage_80": 0.771,
+            "skill_mae": -0.3787
           },
           "weekend": {
             "n_slots": 768,
@@ -1092,63 +1092,63 @@
           "model_b": "lear.v1",
           "horizon_days": 1,
           "n_days": 30,
-          "statistic": 2.443,
-          "p_value": 0.0209,
-          "mean_daily_mae_diff": 12.944
+          "statistic": 2.487,
+          "p_value": 0.0189,
+          "mean_daily_mae_diff": 13.102
         },
         {
           "model_a": "gbm.v1",
           "model_b": "naive_last_day.v1",
           "horizon_days": 1,
           "n_days": 30,
-          "statistic": -0.768,
-          "p_value": 0.4489,
-          "mean_daily_mae_diff": -6.37
+          "statistic": -0.74,
+          "p_value": 0.465,
+          "mean_daily_mae_diff": -6.136
         },
         {
           "model_a": "gbm.v1",
           "model_b": "naive_similar_day.v1",
           "horizon_days": 1,
           "n_days": 30,
-          "statistic": -0.974,
-          "p_value": 0.3379,
-          "mean_daily_mae_diff": -7.289
+          "statistic": -0.945,
+          "p_value": 0.3526,
+          "mean_daily_mae_diff": -7.055
         },
         {
           "model_a": "gbm.v1",
           "model_b": "naive_weekly.v1",
           "horizon_days": 1,
           "n_days": 30,
-          "statistic": -3.074,
-          "p_value": 0.0046,
-          "mean_daily_mae_diff": -43.62
+          "statistic": -2.868,
+          "p_value": 0.0076,
+          "mean_daily_mae_diff": -40.175
         },
         {
           "model_a": "lear.v1",
           "model_b": "naive_last_day.v1",
           "horizon_days": 1,
           "n_days": 30,
-          "statistic": -2.466,
-          "p_value": 0.0198,
-          "mean_daily_mae_diff": -19.314
+          "statistic": -2.454,
+          "p_value": 0.0203,
+          "mean_daily_mae_diff": -19.238
         },
         {
           "model_a": "lear.v1",
           "model_b": "naive_similar_day.v1",
           "horizon_days": 1,
           "n_days": 30,
-          "statistic": -3.128,
-          "p_value": 0.004,
-          "mean_daily_mae_diff": -20.233
+          "statistic": -3.113,
+          "p_value": 0.0041,
+          "mean_daily_mae_diff": -20.157
         },
         {
           "model_a": "lear.v1",
           "model_b": "naive_weekly.v1",
           "horizon_days": 1,
           "n_days": 30,
-          "statistic": -3.661,
-          "p_value": 0.001,
-          "mean_daily_mae_diff": -56.564
+          "statistic": -3.435,
+          "p_value": 0.0018,
+          "mean_daily_mae_diff": -53.277
         },
         {
           "model_a": "naive_last_day.v1",
@@ -1164,81 +1164,81 @@
           "model_b": "naive_weekly.v1",
           "horizon_days": 1,
           "n_days": 30,
-          "statistic": -2.089,
-          "p_value": 0.0456,
-          "mean_daily_mae_diff": -37.25
+          "statistic": -1.915,
+          "p_value": 0.0654,
+          "mean_daily_mae_diff": -34.039
         },
         {
           "model_a": "naive_similar_day.v1",
           "model_b": "naive_weekly.v1",
           "horizon_days": 1,
           "n_days": 30,
-          "statistic": -2.246,
-          "p_value": 0.0325,
-          "mean_daily_mae_diff": -36.331
+          "statistic": -2.057,
+          "p_value": 0.0488,
+          "mean_daily_mae_diff": -33.12
         },
         {
           "model_a": "gbm.v1",
           "model_b": "lear.v1",
           "horizon_days": 2,
           "n_days": 30,
-          "statistic": 0.231,
-          "p_value": 0.8186,
-          "mean_daily_mae_diff": 2.364
+          "statistic": 0.214,
+          "p_value": 0.8324,
+          "mean_daily_mae_diff": 2.177
         },
         {
           "model_a": "gbm.v1",
           "model_b": "naive_last_day.v1",
           "horizon_days": 2,
           "n_days": 30,
-          "statistic": -0.809,
-          "p_value": 0.4251,
-          "mean_daily_mae_diff": -16.029
+          "statistic": -0.75,
+          "p_value": 0.4596,
+          "mean_daily_mae_diff": -14.923
         },
         {
           "model_a": "gbm.v1",
           "model_b": "naive_similar_day.v1",
           "horizon_days": 2,
           "n_days": 30,
-          "statistic": -0.86,
-          "p_value": 0.3969,
-          "mean_daily_mae_diff": -6.314
+          "statistic": -0.682,
+          "p_value": 0.5007,
+          "mean_daily_mae_diff": -5.208
         },
         {
           "model_a": "gbm.v1",
           "model_b": "naive_weekly.v1",
           "horizon_days": 2,
           "n_days": 30,
-          "statistic": -1.872,
-          "p_value": 0.0713,
-          "mean_daily_mae_diff": -29.951
+          "statistic": -1.707,
+          "p_value": 0.0985,
+          "mean_daily_mae_diff": -26.858
         },
         {
           "model_a": "lear.v1",
           "model_b": "naive_last_day.v1",
           "horizon_days": 2,
           "n_days": 30,
-          "statistic": -1.107,
-          "p_value": 0.2776,
-          "mean_daily_mae_diff": -18.393
+          "statistic": -1.025,
+          "p_value": 0.3137,
+          "mean_daily_mae_diff": -17.1
         },
         {
           "model_a": "lear.v1",
           "model_b": "naive_similar_day.v1",
           "horizon_days": 2,
           "n_days": 30,
-          "statistic": -0.83,
-          "p_value": 0.4132,
-          "mean_daily_mae_diff": -8.677
+          "statistic": -0.704,
+          "p_value": 0.4873,
+          "mean_daily_mae_diff": -7.385
         },
         {
           "model_a": "lear.v1",
           "model_b": "naive_weekly.v1",
           "horizon_days": 2,
           "n_days": 30,
-          "statistic": -1.436,
-          "p_value": 0.1617,
-          "mean_daily_mae_diff": -32.314
+          "statistic": -1.314,
+          "p_value": 0.199,
+          "mean_daily_mae_diff": -29.035
         },
         {
           "model_a": "naive_last_day.v1",
@@ -1254,46 +1254,46 @@
           "model_b": "naive_weekly.v1",
           "horizon_days": 2,
           "n_days": 30,
-          "statistic": -0.49,
-          "p_value": 0.6277,
-          "mean_daily_mae_diff": -13.922
+          "statistic": -0.425,
+          "p_value": 0.6738,
+          "mean_daily_mae_diff": -11.935
         },
         {
           "model_a": "naive_similar_day.v1",
           "model_b": "naive_weekly.v1",
           "horizon_days": 2,
           "n_days": 30,
-          "statistic": -1.211,
-          "p_value": 0.2358,
-          "mean_daily_mae_diff": -23.637
+          "statistic": -1.128,
+          "p_value": 0.2687,
+          "mean_daily_mae_diff": -21.65
         }
       ]
     },
     "90d": {
       "from": "2026-10-01",
-      "to": "2026-12-16",
-      "spike_threshold_eur_mwh": 312.03,
+      "to": "2026-12-17",
+      "spike_threshold_eur_mwh": 311.0,
       "models": [
         {
           "model": "gbm.v1",
           "horizon_days": 1,
-          "days_due": 77,
-          "days_forecast": 75,
+          "days_due": 78,
+          "days_forecast": 76,
           "all": {
-            "n_slots": 7204,
-            "mae": 47.129,
-            "rmse": 69.614,
-            "pinball": 15.638,
-            "coverage_80": 0.737,
-            "skill_mae": 0.2789
+            "n_slots": 7300,
+            "mae": 46.694,
+            "rmse": 69.18,
+            "pinball": 15.537,
+            "coverage_80": 0.74,
+            "skill_mae": 0.2803
           },
           "weekday": {
-            "n_slots": 5184,
-            "mae": 47.696,
-            "rmse": 74.846,
-            "pinball": 16.413,
-            "coverage_80": 0.738,
-            "skill_mae": 0.1678
+            "n_slots": 5280,
+            "mae": 47.083,
+            "rmse": 74.195,
+            "pinball": 16.258,
+            "coverage_80": 0.743,
+            "skill_mae": 0.1711
           },
           "weekend": {
             "n_slots": 2020,
@@ -1312,34 +1312,34 @@
             "skill_mae": 0.9365
           },
           "price_spike": {
-            "n_slots": 739,
-            "mae": 109.444,
-            "rmse": 161.673,
-            "pinball": 40.673,
-            "coverage_80": 0.604,
-            "skill_mae": 0.0525
+            "n_slots": 750,
+            "mae": 108.3,
+            "rmse": 160.543,
+            "pinball": 40.225,
+            "coverage_80": 0.607,
+            "skill_mae": 0.0581
           }
         },
         {
           "model": "gbm.v1",
           "horizon_days": 2,
-          "days_due": 76,
-          "days_forecast": 74,
+          "days_due": 77,
+          "days_forecast": 75,
           "all": {
-            "n_slots": 7108,
-            "mae": 56.026,
-            "rmse": 80.77,
-            "pinball": 18.762,
-            "coverage_80": 0.681,
-            "skill_mae": 0.2838
+            "n_slots": 7204,
+            "mae": 55.52,
+            "rmse": 80.267,
+            "pinball": 18.645,
+            "coverage_80": 0.685,
+            "skill_mae": 0.2828
           },
           "weekday": {
-            "n_slots": 4992,
-            "mae": 61.065,
-            "rmse": 89.515,
-            "pinball": 20.482,
-            "coverage_80": 0.688,
-            "skill_mae": 0.1932
+            "n_slots": 5088,
+            "mae": 60.254,
+            "rmse": 88.714,
+            "pinball": 20.285,
+            "coverage_80": 0.693,
+            "skill_mae": 0.1922
           },
           "weekend": {
             "n_slots": 2116,
@@ -1358,34 +1358,34 @@
             "skill_mae": 0.8817
           },
           "price_spike": {
-            "n_slots": 736,
-            "mae": 124.452,
-            "rmse": 180.091,
-            "pinball": 44.05,
-            "coverage_80": 0.625,
-            "skill_mae": 0.1726
+            "n_slots": 747,
+            "mae": 123.098,
+            "rmse": 178.843,
+            "pinball": 43.563,
+            "coverage_80": 0.631,
+            "skill_mae": 0.1744
           }
         },
         {
           "model": "lear.v1",
           "horizon_days": 1,
-          "days_due": 77,
-          "days_forecast": 75,
+          "days_due": 78,
+          "days_forecast": 76,
           "all": {
-            "n_slots": 7204,
-            "mae": 41.604,
-            "rmse": 69.891,
-            "pinball": 13.5,
-            "coverage_80": 0.75,
-            "skill_mae": 0.3634
+            "n_slots": 7300,
+            "mae": 41.428,
+            "rmse": 69.532,
+            "pinball": 13.437,
+            "coverage_80": 0.753,
+            "skill_mae": 0.3615
           },
           "weekday": {
-            "n_slots": 5184,
-            "mae": 44.208,
-            "rmse": 77.498,
-            "pinball": 14.685,
-            "coverage_80": 0.743,
-            "skill_mae": 0.2287
+            "n_slots": 5280,
+            "mae": 43.917,
+            "rmse": 76.917,
+            "pinball": 14.576,
+            "coverage_80": 0.747,
+            "skill_mae": 0.2268
           },
           "weekend": {
             "n_slots": 2020,
@@ -1404,34 +1404,34 @@
             "skill_mae": 0.914
           },
           "price_spike": {
-            "n_slots": 739,
-            "mae": 129.497,
-            "rmse": 180.979,
-            "pinball": 45.254,
-            "coverage_80": 0.442,
-            "skill_mae": -0.1211
+            "n_slots": 750,
+            "mae": 128.508,
+            "rmse": 179.854,
+            "pinball": 44.829,
+            "coverage_80": 0.447,
+            "skill_mae": -0.1177
           }
         },
         {
           "model": "lear.v1",
           "horizon_days": 2,
-          "days_due": 76,
-          "days_forecast": 74,
+          "days_due": 77,
+          "days_forecast": 75,
           "all": {
-            "n_slots": 7108,
-            "mae": 67.598,
-            "rmse": 97.497,
-            "pinball": 21.599,
-            "coverage_80": 0.695,
-            "skill_mae": 0.1359
+            "n_slots": 7204,
+            "mae": 66.949,
+            "rmse": 96.881,
+            "pinball": 21.433,
+            "coverage_80": 0.699,
+            "skill_mae": 0.1352
           },
           "weekday": {
-            "n_slots": 4992,
-            "mae": 70.325,
-            "rmse": 105.966,
-            "pinball": 22.691,
-            "coverage_80": 0.696,
-            "skill_mae": 0.0709
+            "n_slots": 5088,
+            "mae": 69.355,
+            "rmse": 105.008,
+            "pinball": 22.435,
+            "coverage_80": 0.702,
+            "skill_mae": 0.0701
           },
           "weekend": {
             "n_slots": 2116,
@@ -1450,34 +1450,34 @@
             "skill_mae": 0.4746
           },
           "price_spike": {
-            "n_slots": 736,
-            "mae": 185.321,
-            "rmse": 234.315,
-            "pinball": 63.058,
-            "coverage_80": 0.364,
-            "skill_mae": -0.232
+            "n_slots": 747,
+            "mae": 184.165,
+            "rmse": 232.983,
+            "pinball": 62.521,
+            "coverage_80": 0.369,
+            "skill_mae": -0.2352
           }
         },
         {
           "model": "naive_last_day.v1",
           "horizon_days": 1,
-          "days_due": 77,
-          "days_forecast": 75,
+          "days_due": 78,
+          "days_forecast": 76,
           "all": {
-            "n_slots": 7204,
-            "mae": 51.168,
-            "rmse": 84.997,
-            "pinball": 18.213,
-            "coverage_80": 0.751,
-            "skill_mae": 0.2171
+            "n_slots": 7300,
+            "mae": 50.878,
+            "rmse": 84.521,
+            "pinball": 18.109,
+            "coverage_80": 0.754,
+            "skill_mae": 0.2158
           },
           "weekday": {
-            "n_slots": 5184,
-            "mae": 53.539,
-            "rmse": 87.866,
-            "pinball": 18.846,
-            "coverage_80": 0.73,
-            "skill_mae": 0.0659
+            "n_slots": 5280,
+            "mae": 53.095,
+            "rmse": 87.178,
+            "pinball": 18.691,
+            "coverage_80": 0.735,
+            "skill_mae": 0.0653
           },
           "weekend": {
             "n_slots": 2020,
@@ -1496,34 +1496,34 @@
             "skill_mae": 0.9155
           },
           "price_spike": {
-            "n_slots": 739,
-            "mae": 121.235,
-            "rmse": 185.703,
-            "pinball": 46.522,
-            "coverage_80": 0.582,
-            "skill_mae": -0.0495
+            "n_slots": 750,
+            "mae": 120.642,
+            "rmse": 184.932,
+            "pinball": 46.265,
+            "coverage_80": 0.581,
+            "skill_mae": -0.0493
           }
         },
         {
           "model": "naive_last_day.v1",
           "horizon_days": 2,
-          "days_due": 76,
-          "days_forecast": 74,
+          "days_due": 77,
+          "days_forecast": 75,
           "all": {
-            "n_slots": 7108,
-            "mae": 70.017,
-            "rmse": 112.801,
-            "pinball": 24.949,
-            "coverage_80": 0.749,
-            "skill_mae": 0.1049
+            "n_slots": 7204,
+            "mae": 69.312,
+            "rmse": 112.07,
+            "pinball": 24.749,
+            "coverage_80": 0.753,
+            "skill_mae": 0.1046
           },
           "weekday": {
-            "n_slots": 4992,
-            "mae": 69.35,
-            "rmse": 109.012,
-            "pinball": 24.285,
-            "coverage_80": 0.753,
-            "skill_mae": 0.0838
+            "n_slots": 5088,
+            "mae": 68.365,
+            "rmse": 108.013,
+            "pinball": 24.014,
+            "coverage_80": 0.758,
+            "skill_mae": 0.0834
           },
           "weekend": {
             "n_slots": 2116,
@@ -1542,33 +1542,33 @@
             "skill_mae": 0.1197
           },
           "price_spike": {
-            "n_slots": 736,
-            "mae": 166.561,
-            "rmse": 235.114,
-            "pinball": 63.458,
-            "coverage_80": 0.554,
-            "skill_mae": -0.1073
+            "n_slots": 747,
+            "mae": 165.035,
+            "rmse": 233.541,
+            "pinball": 62.796,
+            "coverage_80": 0.56,
+            "skill_mae": -0.1069
           }
         },
         {
           "model": "naive_similar_day.v1",
           "horizon_days": 1,
-          "days_due": 77,
-          "days_forecast": 76,
+          "days_due": 78,
+          "days_forecast": 77,
           "all": {
-            "n_slots": 7300,
-            "mae": 65.109,
-            "rmse": 97.77,
-            "pinball": 23.054,
-            "coverage_80": 0.733,
+            "n_slots": 7396,
+            "mae": 64.641,
+            "rmse": 97.207,
+            "pinball": 22.913,
+            "coverage_80": 0.736,
             "skill_mae": 0.0
           },
           "weekday": {
-            "n_slots": 5184,
-            "mae": 57.314,
-            "rmse": 93.335,
-            "pinball": 20.399,
-            "coverage_80": 0.784,
+            "n_slots": 5280,
+            "mae": 56.801,
+            "rmse": 92.591,
+            "pinball": 20.251,
+            "coverage_80": 0.788,
             "skill_mae": 0.0
           },
           "weekend": {
@@ -1588,33 +1588,33 @@
             "skill_mae": 0.0
           },
           "price_spike": {
-            "n_slots": 739,
-            "mae": 115.512,
-            "rmse": 176.181,
-            "pinball": 42.178,
-            "coverage_80": 0.675,
+            "n_slots": 750,
+            "mae": 114.978,
+            "rmse": 175.497,
+            "pinball": 41.97,
+            "coverage_80": 0.677,
             "skill_mae": 0.0
           }
         },
         {
           "model": "naive_similar_day.v1",
           "horizon_days": 2,
-          "days_due": 76,
-          "days_forecast": 75,
+          "days_due": 77,
+          "days_forecast": 76,
           "all": {
-            "n_slots": 7204,
-            "mae": 77.733,
-            "rmse": 112.698,
-            "pinball": 27.264,
-            "coverage_80": 0.71,
+            "n_slots": 7300,
+            "mae": 76.937,
+            "rmse": 111.977,
+            "pinball": 27.055,
+            "coverage_80": 0.714,
             "skill_mae": 0.0
           },
           "weekday": {
-            "n_slots": 5088,
-            "mae": 75.042,
-            "rmse": 114.646,
-            "pinball": 26.508,
-            "coverage_80": 0.738,
+            "n_slots": 5184,
+            "mae": 73.97,
+            "rmse": 113.611,
+            "pinball": 26.228,
+            "coverage_80": 0.743,
             "skill_mae": 0.0
           },
           "weekend": {
@@ -1634,34 +1634,34 @@
             "skill_mae": 0.0
           },
           "price_spike": {
-            "n_slots": 736,
-            "mae": 150.421,
-            "rmse": 213.12,
-            "pinball": 54.887,
-            "coverage_80": 0.613,
+            "n_slots": 747,
+            "mae": 149.096,
+            "rmse": 211.706,
+            "pinball": 54.339,
+            "coverage_80": 0.618,
             "skill_mae": 0.0
           }
         },
         {
           "model": "naive_weekly.v1",
           "horizon_days": 1,
-          "days_due": 77,
-          "days_forecast": 76,
+          "days_due": 78,
+          "days_forecast": 77,
           "all": {
-            "n_slots": 7300,
-            "mae": 87.183,
-            "rmse": 125.597,
-            "pinball": 30.003,
-            "coverage_80": 0.673,
-            "skill_mae": -0.339
+            "n_slots": 7396,
+            "mae": 86.383,
+            "rmse": 124.825,
+            "pinball": 29.781,
+            "coverage_80": 0.677,
+            "skill_mae": -0.3363
           },
           "weekday": {
-            "n_slots": 5184,
-            "mae": 88.399,
-            "rmse": 132.151,
-            "pinball": 30.369,
-            "coverage_80": 0.677,
-            "skill_mae": -0.5423
+            "n_slots": 5280,
+            "mae": 87.256,
+            "rmse": 131.006,
+            "pinball": 30.052,
+            "coverage_80": 0.683,
+            "skill_mae": -0.5362
           },
           "weekend": {
             "n_slots": 2116,
@@ -1680,34 +1680,34 @@
             "skill_mae": 0.0
           },
           "price_spike": {
-            "n_slots": 739,
-            "mae": 150.123,
-            "rmse": 189.152,
-            "pinball": 50.537,
-            "coverage_80": 0.585,
-            "skill_mae": -0.2996
+            "n_slots": 750,
+            "mae": 148.95,
+            "rmse": 187.985,
+            "pinball": 50.085,
+            "coverage_80": 0.591,
+            "skill_mae": -0.2955
           }
         },
         {
           "model": "naive_weekly.v1",
           "horizon_days": 2,
-          "days_due": 76,
-          "days_forecast": 75,
+          "days_due": 77,
+          "days_forecast": 76,
           "all": {
-            "n_slots": 7204,
-            "mae": 87.956,
-            "rmse": 126.329,
-            "pinball": 30.565,
-            "coverage_80": 0.661,
-            "skill_mae": -0.1315
+            "n_slots": 7300,
+            "mae": 87.136,
+            "rmse": 125.542,
+            "pinball": 30.333,
+            "coverage_80": 0.665,
+            "skill_mae": -0.1326
           },
           "weekday": {
-            "n_slots": 5088,
-            "mae": 89.516,
-            "rmse": 133.255,
-            "pinball": 30.999,
-            "coverage_80": 0.663,
-            "skill_mae": -0.1929
+            "n_slots": 5184,
+            "mae": 88.332,
+            "rmse": 132.078,
+            "pinball": 30.664,
+            "coverage_80": 0.67,
+            "skill_mae": -0.1942
           },
           "weekend": {
             "n_slots": 2116,
@@ -1726,12 +1726,12 @@
             "skill_mae": 0.0
           },
           "price_spike": {
-            "n_slots": 736,
-            "mae": 150.654,
-            "rmse": 189.53,
-            "pinball": 50.99,
-            "coverage_80": 0.571,
-            "skill_mae": -0.0015
+            "n_slots": 747,
+            "mae": 149.468,
+            "rmse": 188.356,
+            "pinball": 50.528,
+            "coverage_80": 0.577,
+            "skill_mae": -0.0025
           }
         }
       ],
@@ -1740,209 +1740,209 @@
           "model_a": "gbm.v1",
           "model_b": "lear.v1",
           "horizon_days": 1,
-          "n_days": 75,
-          "statistic": 1.932,
-          "p_value": 0.0572,
-          "mean_daily_mae_diff": 5.538
+          "n_days": 76,
+          "statistic": 1.858,
+          "p_value": 0.0671,
+          "mean_daily_mae_diff": 5.278
         },
         {
           "model_a": "gbm.v1",
           "model_b": "naive_last_day.v1",
           "horizon_days": 1,
-          "n_days": 75,
-          "statistic": -0.948,
-          "p_value": 0.3463,
-          "mean_daily_mae_diff": -4.038
+          "n_days": 76,
+          "statistic": -0.995,
+          "p_value": 0.3231,
+          "mean_daily_mae_diff": -4.184
         },
         {
           "model_a": "gbm.v1",
           "model_b": "naive_similar_day.v1",
           "horizon_days": 1,
-          "n_days": 75,
-          "statistic": -3.03,
-          "p_value": 0.0034,
-          "mean_daily_mae_diff": -18.153
+          "n_days": 76,
+          "statistic": -3.064,
+          "p_value": 0.003,
+          "mean_daily_mae_diff": -18.113
         },
         {
           "model_a": "gbm.v1",
           "model_b": "naive_weekly.v1",
           "horizon_days": 1,
-          "n_days": 75,
-          "statistic": -5.438,
+          "n_days": 76,
+          "statistic": -5.452,
           "p_value": 0.0,
-          "mean_daily_mae_diff": -40.534
+          "mean_daily_mae_diff": -40.153
         },
         {
           "model_a": "lear.v1",
           "model_b": "naive_last_day.v1",
           "horizon_days": 1,
-          "n_days": 75,
-          "statistic": -2.27,
-          "p_value": 0.0261,
-          "mean_daily_mae_diff": -9.576
+          "n_days": 76,
+          "statistic": -2.273,
+          "p_value": 0.0259,
+          "mean_daily_mae_diff": -9.462
         },
         {
           "model_a": "lear.v1",
           "model_b": "naive_similar_day.v1",
           "horizon_days": 1,
-          "n_days": 75,
-          "statistic": -4.501,
+          "n_days": 76,
+          "statistic": -4.497,
           "p_value": 0.0,
-          "mean_daily_mae_diff": -23.692
+          "mean_daily_mae_diff": -23.392
         },
         {
           "model_a": "lear.v1",
           "model_b": "naive_weekly.v1",
           "horizon_days": 1,
-          "n_days": 75,
-          "statistic": -6.017,
+          "n_days": 76,
+          "statistic": -5.992,
           "p_value": 0.0,
-          "mean_daily_mae_diff": -46.072
+          "mean_daily_mae_diff": -45.432
         },
         {
           "model_a": "naive_last_day.v1",
           "model_b": "naive_similar_day.v1",
           "horizon_days": 1,
-          "n_days": 75,
-          "statistic": -2.4,
+          "n_days": 76,
+          "statistic": -2.399,
           "p_value": 0.0189,
-          "mean_daily_mae_diff": -14.115
+          "mean_daily_mae_diff": -13.93
         },
         {
           "model_a": "naive_last_day.v1",
           "model_b": "naive_weekly.v1",
           "horizon_days": 1,
-          "n_days": 75,
-          "statistic": -4.14,
+          "n_days": 76,
+          "statistic": -4.128,
           "p_value": 0.0001,
-          "mean_daily_mae_diff": -36.496
+          "mean_daily_mae_diff": -35.969
         },
         {
           "model_a": "naive_similar_day.v1",
           "model_b": "naive_weekly.v1",
           "horizon_days": 1,
-          "n_days": 76,
-          "statistic": -3.112,
-          "p_value": 0.0026,
-          "mean_daily_mae_diff": -22.086
+          "n_days": 77,
+          "statistic": -3.102,
+          "p_value": 0.0027,
+          "mean_daily_mae_diff": -21.754
         },
         {
           "model_a": "gbm.v1",
           "model_b": "lear.v1",
           "horizon_days": 2,
-          "n_days": 74,
-          "statistic": -1.971,
-          "p_value": 0.0525,
-          "mean_daily_mae_diff": -11.537
+          "n_days": 75,
+          "statistic": -1.972,
+          "p_value": 0.0524,
+          "mean_daily_mae_diff": -11.395
         },
         {
           "model_a": "gbm.v1",
           "model_b": "naive_last_day.v1",
           "horizon_days": 2,
-          "n_days": 74,
-          "statistic": -1.44,
-          "p_value": 0.1542,
-          "mean_daily_mae_diff": -13.941
+          "n_days": 75,
+          "statistic": -1.439,
+          "p_value": 0.1545,
+          "mean_daily_mae_diff": -13.743
         },
         {
           "model_a": "gbm.v1",
           "model_b": "naive_similar_day.v1",
           "horizon_days": 2,
-          "n_days": 74,
-          "statistic": -2.823,
-          "p_value": 0.0061,
-          "mean_daily_mae_diff": -22.134
+          "n_days": 75,
+          "statistic": -2.819,
+          "p_value": 0.0062,
+          "mean_daily_mae_diff": -21.827
         },
         {
           "model_a": "gbm.v1",
           "model_b": "naive_weekly.v1",
           "horizon_days": 2,
-          "n_days": 74,
-          "statistic": -3.55,
+          "n_days": 75,
+          "statistic": -3.555,
           "p_value": 0.0007,
-          "mean_daily_mae_diff": -32.501
+          "mean_daily_mae_diff": -32.168
         },
         {
           "model_a": "lear.v1",
           "model_b": "naive_last_day.v1",
           "horizon_days": 2,
-          "n_days": 74,
-          "statistic": -0.25,
-          "p_value": 0.8035,
-          "mean_daily_mae_diff": -2.404
+          "n_days": 75,
+          "statistic": -0.247,
+          "p_value": 0.8053,
+          "mean_daily_mae_diff": -2.348
         },
         {
           "model_a": "lear.v1",
           "model_b": "naive_similar_day.v1",
           "horizon_days": 2,
-          "n_days": 74,
-          "statistic": -1.277,
-          "p_value": 0.2058,
-          "mean_daily_mae_diff": -10.597
+          "n_days": 75,
+          "statistic": -1.274,
+          "p_value": 0.2066,
+          "mean_daily_mae_diff": -10.432
         },
         {
           "model_a": "lear.v1",
           "model_b": "naive_weekly.v1",
           "horizon_days": 2,
-          "n_days": 74,
-          "statistic": -1.831,
-          "p_value": 0.0712,
-          "mean_daily_mae_diff": -20.964
+          "n_days": 75,
+          "statistic": -1.838,
+          "p_value": 0.07,
+          "mean_daily_mae_diff": -20.773
         },
         {
           "model_a": "naive_last_day.v1",
           "model_b": "naive_similar_day.v1",
           "horizon_days": 2,
-          "n_days": 74,
+          "n_days": 75,
           "statistic": -0.85,
-          "p_value": 0.3984,
-          "mean_daily_mae_diff": -8.193
+          "p_value": 0.3983,
+          "mean_daily_mae_diff": -8.084
         },
         {
           "model_a": "naive_last_day.v1",
           "model_b": "naive_weekly.v1",
           "horizon_days": 2,
-          "n_days": 74,
-          "statistic": -1.329,
-          "p_value": 0.1881,
-          "mean_daily_mae_diff": -18.56
+          "n_days": 75,
+          "statistic": -1.337,
+          "p_value": 0.1854,
+          "mean_daily_mae_diff": -18.425
         },
         {
           "model_a": "naive_similar_day.v1",
           "model_b": "naive_weekly.v1",
           "horizon_days": 2,
-          "n_days": 75,
-          "statistic": -1.17,
-          "p_value": 0.2459,
-          "mean_daily_mae_diff": -10.229
+          "n_days": 76,
+          "statistic": -1.183,
+          "p_value": 0.2407,
+          "mean_daily_mae_diff": -10.205
         }
       ]
     },
     "all": {
       "from": "2026-10-01",
-      "to": "2026-12-16",
-      "spike_threshold_eur_mwh": 312.03,
+      "to": "2026-12-17",
+      "spike_threshold_eur_mwh": 311.0,
       "models": [
         {
           "model": "gbm.v1",
           "horizon_days": 1,
-          "days_due": 77,
-          "days_forecast": 75,
+          "days_due": 78,
+          "days_forecast": 76,
           "all": {
-            "n_slots": 7204,
-            "mae": 47.129,
-            "rmse": 69.614,
-            "pinball": 15.638,
-            "coverage_80": 0.737,
-            "skill_mae": 0.2789
+            "n_slots": 7300,
+            "mae": 46.694,
+            "rmse": 69.18,
+            "pinball": 15.537,
+            "coverage_80": 0.74,
+            "skill_mae": 0.2803
           },
           "weekday": {
-            "n_slots": 5184,
-            "mae": 47.696,
-            "rmse": 74.846,
-            "pinball": 16.413,
-            "coverage_80": 0.738,
-            "skill_mae": 0.1678
+            "n_slots": 5280,
+            "mae": 47.083,
+            "rmse": 74.195,
+            "pinball": 16.258,
+            "coverage_80": 0.743,
+            "skill_mae": 0.1711
           },
           "weekend": {
             "n_slots": 2020,
@@ -1961,34 +1961,34 @@
             "skill_mae": 0.9365
           },
           "price_spike": {
-            "n_slots": 739,
-            "mae": 109.444,
-            "rmse": 161.673,
-            "pinball": 40.673,
-            "coverage_80": 0.604,
-            "skill_mae": 0.0525
+            "n_slots": 750,
+            "mae": 108.3,
+            "rmse": 160.543,
+            "pinball": 40.225,
+            "coverage_80": 0.607,
+            "skill_mae": 0.0581
           }
         },
         {
           "model": "gbm.v1",
           "horizon_days": 2,
-          "days_due": 76,
-          "days_forecast": 74,
+          "days_due": 77,
+          "days_forecast": 75,
           "all": {
-            "n_slots": 7108,
-            "mae": 56.026,
-            "rmse": 80.77,
-            "pinball": 18.762,
-            "coverage_80": 0.681,
-            "skill_mae": 0.2838
+            "n_slots": 7204,
+            "mae": 55.52,
+            "rmse": 80.267,
+            "pinball": 18.645,
+            "coverage_80": 0.685,
+            "skill_mae": 0.2828
           },
           "weekday": {
-            "n_slots": 4992,
-            "mae": 61.065,
-            "rmse": 89.515,
-            "pinball": 20.482,
-            "coverage_80": 0.688,
-            "skill_mae": 0.1932
+            "n_slots": 5088,
+            "mae": 60.254,
+            "rmse": 88.714,
+            "pinball": 20.285,
+            "coverage_80": 0.693,
+            "skill_mae": 0.1922
           },
           "weekend": {
             "n_slots": 2116,
@@ -2007,34 +2007,34 @@
             "skill_mae": 0.8817
           },
           "price_spike": {
-            "n_slots": 736,
-            "mae": 124.452,
-            "rmse": 180.091,
-            "pinball": 44.05,
-            "coverage_80": 0.625,
-            "skill_mae": 0.1726
+            "n_slots": 747,
+            "mae": 123.098,
+            "rmse": 178.843,
+            "pinball": 43.563,
+            "coverage_80": 0.631,
+            "skill_mae": 0.1744
           }
         },
         {
           "model": "lear.v1",
           "horizon_days": 1,
-          "days_due": 77,
-          "days_forecast": 75,
+          "days_due": 78,
+          "days_forecast": 76,
           "all": {
-            "n_slots": 7204,
-            "mae": 41.604,
-            "rmse": 69.891,
-            "pinball": 13.5,
-            "coverage_80": 0.75,
-            "skill_mae": 0.3634
+            "n_slots": 7300,
+            "mae": 41.428,
+            "rmse": 69.532,
+            "pinball": 13.437,
+            "coverage_80": 0.753,
+            "skill_mae": 0.3615
           },
           "weekday": {
-            "n_slots": 5184,
-            "mae": 44.208,
-            "rmse": 77.498,
-            "pinball": 14.685,
-            "coverage_80": 0.743,
-            "skill_mae": 0.2287
+            "n_slots": 5280,
+            "mae": 43.917,
+            "rmse": 76.917,
+            "pinball": 14.576,
+            "coverage_80": 0.747,
+            "skill_mae": 0.2268
           },
           "weekend": {
             "n_slots": 2020,
@@ -2053,34 +2053,34 @@
             "skill_mae": 0.914
           },
           "price_spike": {
-            "n_slots": 739,
-            "mae": 129.497,
-            "rmse": 180.979,
-            "pinball": 45.254,
-            "coverage_80": 0.442,
-            "skill_mae": -0.1211
+            "n_slots": 750,
+            "mae": 128.508,
+            "rmse": 179.854,
+            "pinball": 44.829,
+            "coverage_80": 0.447,
+            "skill_mae": -0.1177
           }
         },
         {
           "model": "lear.v1",
           "horizon_days": 2,
-          "days_due": 76,
-          "days_forecast": 74,
+          "days_due": 77,
+          "days_forecast": 75,
           "all": {
-            "n_slots": 7108,
-            "mae": 67.598,
-            "rmse": 97.497,
-            "pinball": 21.599,
-            "coverage_80": 0.695,
-            "skill_mae": 0.1359
+            "n_slots": 7204,
+            "mae": 66.949,
+            "rmse": 96.881,
+            "pinball": 21.433,
+            "coverage_80": 0.699,
+            "skill_mae": 0.1352
           },
           "weekday": {
-            "n_slots": 4992,
-            "mae": 70.325,
-            "rmse": 105.966,
-            "pinball": 22.691,
-            "coverage_80": 0.696,
-            "skill_mae": 0.0709
+            "n_slots": 5088,
+            "mae": 69.355,
+            "rmse": 105.008,
+            "pinball": 22.435,
+            "coverage_80": 0.702,
+            "skill_mae": 0.0701
           },
           "weekend": {
             "n_slots": 2116,
@@ -2099,34 +2099,34 @@
             "skill_mae": 0.4746
           },
           "price_spike": {
-            "n_slots": 736,
-            "mae": 185.321,
-            "rmse": 234.315,
-            "pinball": 63.058,
-            "coverage_80": 0.364,
-            "skill_mae": -0.232
+            "n_slots": 747,
+            "mae": 184.165,
+            "rmse": 232.983,
+            "pinball": 62.521,
+            "coverage_80": 0.369,
+            "skill_mae": -0.2352
           }
         },
         {
           "model": "naive_last_day.v1",
           "horizon_days": 1,
-          "days_due": 77,
-          "days_forecast": 75,
+          "days_due": 78,
+          "days_forecast": 76,
           "all": {
-            "n_slots": 7204,
-            "mae": 51.168,
-            "rmse": 84.997,
-            "pinball": 18.213,
-            "coverage_80": 0.751,
-            "skill_mae": 0.2171
+            "n_slots": 7300,
+            "mae": 50.878,
+            "rmse": 84.521,
+            "pinball": 18.109,
+            "coverage_80": 0.754,
+            "skill_mae": 0.2158
           },
           "weekday": {
-            "n_slots": 5184,
-            "mae": 53.539,
-            "rmse": 87.866,
-            "pinball": 18.846,
-            "coverage_80": 0.73,
-            "skill_mae": 0.0659
+            "n_slots": 5280,
+            "mae": 53.095,
+            "rmse": 87.178,
+            "pinball": 18.691,
+            "coverage_80": 0.735,
+            "skill_mae": 0.0653
           },
           "weekend": {
             "n_slots": 2020,
@@ -2145,34 +2145,34 @@
             "skill_mae": 0.9155
           },
           "price_spike": {
-            "n_slots": 739,
-            "mae": 121.235,
-            "rmse": 185.703,
-            "pinball": 46.522,
-            "coverage_80": 0.582,
-            "skill_mae": -0.0495
+            "n_slots": 750,
+            "mae": 120.642,
+            "rmse": 184.932,
+            "pinball": 46.265,
+            "coverage_80": 0.581,
+            "skill_mae": -0.0493
           }
         },
         {
           "model": "naive_last_day.v1",
           "horizon_days": 2,
-          "days_due": 76,
-          "days_forecast": 74,
+          "days_due": 77,
+          "days_forecast": 75,
           "all": {
-            "n_slots": 7108,
-            "mae": 70.017,
-            "rmse": 112.801,
-            "pinball": 24.949,
-            "coverage_80": 0.749,
-            "skill_mae": 0.1049
+            "n_slots": 7204,
+            "mae": 69.312,
+            "rmse": 112.07,
+            "pinball": 24.749,
+            "coverage_80": 0.753,
+            "skill_mae": 0.1046
           },
           "weekday": {
-            "n_slots": 4992,
-            "mae": 69.35,
-            "rmse": 109.012,
-            "pinball": 24.285,
-            "coverage_80": 0.753,
-            "skill_mae": 0.0838
+            "n_slots": 5088,
+            "mae": 68.365,
+            "rmse": 108.013,
+            "pinball": 24.014,
+            "coverage_80": 0.758,
+            "skill_mae": 0.0834
           },
           "weekend": {
             "n_slots": 2116,
@@ -2191,33 +2191,33 @@
             "skill_mae": 0.1197
           },
           "price_spike": {
-            "n_slots": 736,
-            "mae": 166.561,
-            "rmse": 235.114,
-            "pinball": 63.458,
-            "coverage_80": 0.554,
-            "skill_mae": -0.1073
+            "n_slots": 747,
+            "mae": 165.035,
+            "rmse": 233.541,
+            "pinball": 62.796,
+            "coverage_80": 0.56,
+            "skill_mae": -0.1069
           }
         },
         {
           "model": "naive_similar_day.v1",
           "horizon_days": 1,
-          "days_due": 77,
-          "days_forecast": 76,
+          "days_due": 78,
+          "days_forecast": 77,
           "all": {
-            "n_slots": 7300,
-            "mae": 65.109,
-            "rmse": 97.77,
-            "pinball": 23.054,
-            "coverage_80": 0.733,
+            "n_slots": 7396,
+            "mae": 64.641,
+            "rmse": 97.207,
+            "pinball": 22.913,
+            "coverage_80": 0.736,
             "skill_mae": 0.0
           },
           "weekday": {
-            "n_slots": 5184,
-            "mae": 57.314,
-            "rmse": 93.335,
-            "pinball": 20.399,
-            "coverage_80": 0.784,
+            "n_slots": 5280,
+            "mae": 56.801,
+            "rmse": 92.591,
+            "pinball": 20.251,
+            "coverage_80": 0.788,
             "skill_mae": 0.0
           },
           "weekend": {
@@ -2237,33 +2237,33 @@
             "skill_mae": 0.0
           },
           "price_spike": {
-            "n_slots": 739,
-            "mae": 115.512,
-            "rmse": 176.181,
-            "pinball": 42.178,
-            "coverage_80": 0.675,
+            "n_slots": 750,
+            "mae": 114.978,
+            "rmse": 175.497,
+            "pinball": 41.97,
+            "coverage_80": 0.677,
             "skill_mae": 0.0
           }
         },
         {
           "model": "naive_similar_day.v1",
           "horizon_days": 2,
-          "days_due": 76,
-          "days_forecast": 75,
+          "days_due": 77,
+          "days_forecast": 76,
           "all": {
-            "n_slots": 7204,
-            "mae": 77.733,
-            "rmse": 112.698,
-            "pinball": 27.264,
-            "coverage_80": 0.71,
+            "n_slots": 7300,
+            "mae": 76.937,
+            "rmse": 111.977,
+            "pinball": 27.055,
+            "coverage_80": 0.714,
             "skill_mae": 0.0
           },
           "weekday": {
-            "n_slots": 5088,
-            "mae": 75.042,
-            "rmse": 114.646,
-            "pinball": 26.508,
-            "coverage_80": 0.738,
+            "n_slots": 5184,
+            "mae": 73.97,
+            "rmse": 113.611,
+            "pinball": 26.228,
+            "coverage_80": 0.743,
             "skill_mae": 0.0
           },
           "weekend": {
@@ -2283,34 +2283,34 @@
             "skill_mae": 0.0
           },
           "price_spike": {
-            "n_slots": 736,
-            "mae": 150.421,
-            "rmse": 213.12,
-            "pinball": 54.887,
-            "coverage_80": 0.613,
+            "n_slots": 747,
+            "mae": 149.096,
+            "rmse": 211.706,
+            "pinball": 54.339,
+            "coverage_80": 0.618,
             "skill_mae": 0.0
           }
         },
         {
           "model": "naive_weekly.v1",
           "horizon_days": 1,
-          "days_due": 77,
-          "days_forecast": 76,
+          "days_due": 78,
+          "days_forecast": 77,
           "all": {
-            "n_slots": 7300,
-            "mae": 87.183,
-            "rmse": 125.597,
-            "pinball": 30.003,
-            "coverage_80": 0.673,
-            "skill_mae": -0.339
+            "n_slots": 7396,
+            "mae": 86.383,
+            "rmse": 124.825,
+            "pinball": 29.781,
+            "coverage_80": 0.677,
+            "skill_mae": -0.3363
           },
           "weekday": {
-            "n_slots": 5184,
-            "mae": 88.399,
-            "rmse": 132.151,
-            "pinball": 30.369,
-            "coverage_80": 0.677,
-            "skill_mae": -0.5423
+            "n_slots": 5280,
+            "mae": 87.256,
+            "rmse": 131.006,
+            "pinball": 30.052,
+            "coverage_80": 0.683,
+            "skill_mae": -0.5362
           },
           "weekend": {
             "n_slots": 2116,
@@ -2329,34 +2329,34 @@
             "skill_mae": 0.0
           },
           "price_spike": {
-            "n_slots": 739,
-            "mae": 150.123,
-            "rmse": 189.152,
-            "pinball": 50.537,
-            "coverage_80": 0.585,
-            "skill_mae": -0.2996
+            "n_slots": 750,
+            "mae": 148.95,
+            "rmse": 187.985,
+            "pinball": 50.085,
+            "coverage_80": 0.591,
+            "skill_mae": -0.2955
           }
         },
         {
           "model": "naive_weekly.v1",
           "horizon_days": 2,
-          "days_due": 76,
-          "days_forecast": 75,
+          "days_due": 77,
+          "days_forecast": 76,
           "all": {
-            "n_slots": 7204,
-            "mae": 87.956,
-            "rmse": 126.329,
-            "pinball": 30.565,
-            "coverage_80": 0.661,
-            "skill_mae": -0.1315
+            "n_slots": 7300,
+            "mae": 87.136,
+            "rmse": 125.542,
+            "pinball": 30.333,
+            "coverage_80": 0.665,
+            "skill_mae": -0.1326
           },
           "weekday": {
-            "n_slots": 5088,
-            "mae": 89.516,
-            "rmse": 133.255,
-            "pinball": 30.999,
-            "coverage_80": 0.663,
-            "skill_mae": -0.1929
+            "n_slots": 5184,
+            "mae": 88.332,
+            "rmse": 132.078,
+            "pinball": 30.664,
+            "coverage_80": 0.67,
+            "skill_mae": -0.1942
           },
           "weekend": {
             "n_slots": 2116,
@@ -2375,12 +2375,12 @@
             "skill_mae": 0.0
           },
           "price_spike": {
-            "n_slots": 736,
-            "mae": 150.654,
-            "rmse": 189.53,
-            "pinball": 50.99,
-            "coverage_80": 0.571,
-            "skill_mae": -0.0015
+            "n_slots": 747,
+            "mae": 149.468,
+            "rmse": 188.356,
+            "pinball": 50.528,
+            "coverage_80": 0.577,
+            "skill_mae": -0.0025
           }
         }
       ],
@@ -2389,181 +2389,181 @@
           "model_a": "gbm.v1",
           "model_b": "lear.v1",
           "horizon_days": 1,
-          "n_days": 75,
-          "statistic": 1.932,
-          "p_value": 0.0572,
-          "mean_daily_mae_diff": 5.538
+          "n_days": 76,
+          "statistic": 1.858,
+          "p_value": 0.0671,
+          "mean_daily_mae_diff": 5.278
         },
         {
           "model_a": "gbm.v1",
           "model_b": "naive_last_day.v1",
           "horizon_days": 1,
-          "n_days": 75,
-          "statistic": -0.948,
-          "p_value": 0.3463,
-          "mean_daily_mae_diff": -4.038
+          "n_days": 76,
+          "statistic": -0.995,
+          "p_value": 0.3231,
+          "mean_daily_mae_diff": -4.184
         },
         {
           "model_a": "gbm.v1",
           "model_b": "naive_similar_day.v1",
           "horizon_days": 1,
-          "n_days": 75,
-          "statistic": -3.03,
-          "p_value": 0.0034,
-          "mean_daily_mae_diff": -18.153
+          "n_days": 76,
+          "statistic": -3.064,
+          "p_value": 0.003,
+          "mean_daily_mae_diff": -18.113
         },
         {
           "model_a": "gbm.v1",
           "model_b": "naive_weekly.v1",
           "horizon_days": 1,
-          "n_days": 75,
-          "statistic": -5.438,
+          "n_days": 76,
+          "statistic": -5.452,
           "p_value": 0.0,
-          "mean_daily_mae_diff": -40.534
+          "mean_daily_mae_diff": -40.153
         },
         {
           "model_a": "lear.v1",
           "model_b": "naive_last_day.v1",
           "horizon_days": 1,
-          "n_days": 75,
-          "statistic": -2.27,
-          "p_value": 0.0261,
-          "mean_daily_mae_diff": -9.576
+          "n_days": 76,
+          "statistic": -2.273,
+          "p_value": 0.0259,
+          "mean_daily_mae_diff": -9.462
         },
         {
           "model_a": "lear.v1",
           "model_b": "naive_similar_day.v1",
           "horizon_days": 1,
-          "n_days": 75,
-          "statistic": -4.501,
+          "n_days": 76,
+          "statistic": -4.497,
           "p_value": 0.0,
-          "mean_daily_mae_diff": -23.692
+          "mean_daily_mae_diff": -23.392
         },
         {
           "model_a": "lear.v1",
           "model_b": "naive_weekly.v1",
           "horizon_days": 1,
-          "n_days": 75,
-          "statistic": -6.017,
+          "n_days": 76,
+          "statistic": -5.992,
           "p_value": 0.0,
-          "mean_daily_mae_diff": -46.072
+          "mean_daily_mae_diff": -45.432
         },
         {
           "model_a": "naive_last_day.v1",
           "model_b": "naive_similar_day.v1",
           "horizon_days": 1,
-          "n_days": 75,
-          "statistic": -2.4,
+          "n_days": 76,
+          "statistic": -2.399,
           "p_value": 0.0189,
-          "mean_daily_mae_diff": -14.115
+          "mean_daily_mae_diff": -13.93
         },
         {
           "model_a": "naive_last_day.v1",
           "model_b": "naive_weekly.v1",
           "horizon_days": 1,
-          "n_days": 75,
-          "statistic": -4.14,
+          "n_days": 76,
+          "statistic": -4.128,
           "p_value": 0.0001,
-          "mean_daily_mae_diff": -36.496
+          "mean_daily_mae_diff": -35.969
         },
         {
           "model_a": "naive_similar_day.v1",
           "model_b": "naive_weekly.v1",
           "horizon_days": 1,
-          "n_days": 76,
-          "statistic": -3.112,
-          "p_value": 0.0026,
-          "mean_daily_mae_diff": -22.086
+          "n_days": 77,
+          "statistic": -3.102,
+          "p_value": 0.0027,
+          "mean_daily_mae_diff": -21.754
         },
         {
           "model_a": "gbm.v1",
           "model_b": "lear.v1",
           "horizon_days": 2,
-          "n_days": 74,
-          "statistic": -1.971,
-          "p_value": 0.0525,
-          "mean_daily_mae_diff": -11.537
+          "n_days": 75,
+          "statistic": -1.972,
+          "p_value": 0.0524,
+          "mean_daily_mae_diff": -11.395
         },
         {
           "model_a": "gbm.v1",
           "model_b": "naive_last_day.v1",
           "horizon_days": 2,
-          "n_days": 74,
-          "statistic": -1.44,
-          "p_value": 0.1542,
-          "mean_daily_mae_diff": -13.941
+          "n_days": 75,
+          "statistic": -1.439,
+          "p_value": 0.1545,
+          "mean_daily_mae_diff": -13.743
         },
         {
           "model_a": "gbm.v1",
           "model_b": "naive_similar_day.v1",
           "horizon_days": 2,
-          "n_days": 74,
-          "statistic": -2.823,
-          "p_value": 0.0061,
-          "mean_daily_mae_diff": -22.134
+          "n_days": 75,
+          "statistic": -2.819,
+          "p_value": 0.0062,
+          "mean_daily_mae_diff": -21.827
         },
         {
           "model_a": "gbm.v1",
           "model_b": "naive_weekly.v1",
           "horizon_days": 2,
-          "n_days": 74,
-          "statistic": -3.55,
+          "n_days": 75,
+          "statistic": -3.555,
           "p_value": 0.0007,
-          "mean_daily_mae_diff": -32.501
+          "mean_daily_mae_diff": -32.168
         },
         {
           "model_a": "lear.v1",
           "model_b": "naive_last_day.v1",
           "horizon_days": 2,
-          "n_days": 74,
-          "statistic": -0.25,
-          "p_value": 0.8035,
-          "mean_daily_mae_diff": -2.404
+          "n_days": 75,
+          "statistic": -0.247,
+          "p_value": 0.8053,
+          "mean_daily_mae_diff": -2.348
         },
         {
           "model_a": "lear.v1",
           "model_b": "naive_similar_day.v1",
           "horizon_days": 2,
-          "n_days": 74,
-          "statistic": -1.277,
-          "p_value": 0.2058,
-          "mean_daily_mae_diff": -10.597
+          "n_days": 75,
+          "statistic": -1.274,
+          "p_value": 0.2066,
+          "mean_daily_mae_diff": -10.432
         },
         {
           "model_a": "lear.v1",
           "model_b": "naive_weekly.v1",
           "horizon_days": 2,
-          "n_days": 74,
-          "statistic": -1.831,
-          "p_value": 0.0712,
-          "mean_daily_mae_diff": -20.964
+          "n_days": 75,
+          "statistic": -1.838,
+          "p_value": 0.07,
+          "mean_daily_mae_diff": -20.773
         },
         {
           "model_a": "naive_last_day.v1",
           "model_b": "naive_similar_day.v1",
           "horizon_days": 2,
-          "n_days": 74,
+          "n_days": 75,
           "statistic": -0.85,
-          "p_value": 0.3984,
-          "mean_daily_mae_diff": -8.193
+          "p_value": 0.3983,
+          "mean_daily_mae_diff": -8.084
         },
         {
           "model_a": "naive_last_day.v1",
           "model_b": "naive_weekly.v1",
           "horizon_days": 2,
-          "n_days": 74,
-          "statistic": -1.329,
-          "p_value": 0.1881,
-          "mean_daily_mae_diff": -18.56
+          "n_days": 75,
+          "statistic": -1.337,
+          "p_value": 0.1854,
+          "mean_daily_mae_diff": -18.425
         },
         {
           "model_a": "naive_similar_day.v1",
           "model_b": "naive_weekly.v1",
           "horizon_days": 2,
-          "n_days": 75,
-          "statistic": -1.17,
-          "p_value": 0.2459,
-          "mean_daily_mae_diff": -10.229
+          "n_days": 76,
+          "statistic": -1.183,
+          "p_value": 0.2407,
+          "mean_daily_mae_diff": -10.205
         }
       ]
     }
@@ -2701,11 +2701,11 @@
           "hit_rate": 0.0,
           "mean_p_cheapest": 0.191,
           "brier_cheapest": 0.0508,
-          "near_rate": 0.429,
-          "mean_p_near": 0.645,
-          "brier_near": 0.3477,
-          "mean_regret_eur_mwh": 8.04,
-          "saving_vs_day_mean_eur_mwh": 28.26
+          "near_rate": 0.571,
+          "mean_p_near": 0.64,
+          "brier_near": 0.2591,
+          "mean_regret_eur_mwh": 7.05,
+          "saving_vs_day_mean_eur_mwh": 33.59
         },
         {
           "model": "gbm.v1",
@@ -2713,13 +2713,13 @@
           "days_due": 7,
           "days_scored": 7,
           "hit_rate": 0.0,
-          "mean_p_cheapest": 0.134,
-          "brier_cheapest": 0.0199,
+          "mean_p_cheapest": 0.181,
+          "brier_cheapest": 0.0469,
           "near_rate": 0.714,
-          "mean_p_near": 0.752,
-          "brier_near": 0.1704,
-          "mean_regret_eur_mwh": 4.06,
-          "saving_vs_day_mean_eur_mwh": 32.24
+          "mean_p_near": 0.745,
+          "brier_near": 0.1715,
+          "mean_regret_eur_mwh": 4.02,
+          "saving_vs_day_mean_eur_mwh": 36.62
         },
         {
           "model": "lear.v1",
@@ -2730,10 +2730,10 @@
           "mean_p_cheapest": 0.1,
           "brier_cheapest": 0.1327,
           "near_rate": 0.857,
-          "mean_p_near": 0.605,
-          "brier_near": 0.1134,
-          "mean_regret_eur_mwh": 2.87,
-          "saving_vs_day_mean_eur_mwh": 33.42
+          "mean_p_near": 0.595,
+          "brier_near": 0.121,
+          "mean_regret_eur_mwh": 3.31,
+          "saving_vs_day_mean_eur_mwh": 37.32
         },
         {
           "model": "lear.v1",
@@ -2741,13 +2741,13 @@
           "days_due": 7,
           "days_scored": 7,
           "hit_rate": 0.143,
-          "mean_p_cheapest": 0.143,
-          "brier_cheapest": 0.1556,
-          "near_rate": 0.857,
-          "mean_p_near": 0.712,
-          "brier_near": 0.0584,
-          "mean_regret_eur_mwh": 5.19,
-          "saving_vs_day_mean_eur_mwh": 31.11
+          "mean_p_cheapest": 0.14,
+          "brier_cheapest": 0.1549,
+          "near_rate": 0.714,
+          "mean_p_near": 0.691,
+          "brier_near": 0.1211,
+          "mean_regret_eur_mwh": 5.47,
+          "saving_vs_day_mean_eur_mwh": 35.17
         },
         {
           "model": "naive_last_day.v1",
@@ -2755,13 +2755,13 @@
           "days_due": 7,
           "days_scored": 7,
           "hit_rate": 0.143,
-          "mean_p_cheapest": 0.078,
-          "brier_cheapest": 0.1325,
-          "near_rate": 0.571,
-          "mean_p_near": 0.378,
-          "brier_near": 0.3076,
-          "mean_regret_eur_mwh": 3.79,
-          "saving_vs_day_mean_eur_mwh": 32.51
+          "mean_p_cheapest": 0.075,
+          "brier_cheapest": 0.1322,
+          "near_rate": 0.429,
+          "mean_p_near": 0.363,
+          "brier_near": 0.2662,
+          "mean_regret_eur_mwh": 5.3,
+          "saving_vs_day_mean_eur_mwh": 35.33
         },
         {
           "model": "naive_last_day.v1",
@@ -2769,13 +2769,13 @@
           "days_due": 7,
           "days_scored": 7,
           "hit_rate": 0.0,
-          "mean_p_cheapest": 0.097,
-          "brier_cheapest": 0.0138,
+          "mean_p_cheapest": 0.075,
+          "brier_cheapest": 0.0088,
           "near_rate": 0.429,
-          "mean_p_near": 0.354,
-          "brier_near": 0.1928,
-          "mean_regret_eur_mwh": 4.51,
-          "saving_vs_day_mean_eur_mwh": 31.79
+          "mean_p_near": 0.297,
+          "brier_near": 0.2525,
+          "mean_regret_eur_mwh": 4.38,
+          "saving_vs_day_mean_eur_mwh": 36.25
         },
         {
           "model": "naive_similar_day.v1",
@@ -2783,41 +2783,41 @@
           "days_due": 7,
           "days_scored": 7,
           "hit_rate": 0.0,
-          "mean_p_cheapest": 0.16,
-          "brier_cheapest": 0.0603,
+          "mean_p_cheapest": 0.151,
+          "brier_cheapest": 0.0589,
+          "near_rate": 0.429,
+          "mean_p_near": 0.42,
+          "brier_near": 0.2536,
+          "mean_regret_eur_mwh": 5.49,
+          "saving_vs_day_mean_eur_mwh": 35.14
+        },
+        {
+          "model": "naive_similar_day.v1",
+          "horizon_days": 2,
+          "days_due": 7,
+          "days_scored": 7,
+          "hit_rate": 0.0,
+          "mean_p_cheapest": 0.166,
+          "brier_cheapest": 0.0624,
+          "near_rate": 0.429,
+          "mean_p_near": 0.43,
+          "brier_near": 0.2722,
+          "mean_regret_eur_mwh": 4.3,
+          "saving_vs_day_mean_eur_mwh": 36.33
+        },
+        {
+          "model": "naive_weekly.v1",
+          "horizon_days": 1,
+          "days_due": 7,
+          "days_scored": 7,
+          "hit_rate": 0.143,
+          "mean_p_cheapest": 0.208,
+          "brier_cheapest": 0.18,
           "near_rate": 0.571,
-          "mean_p_near": 0.436,
-          "brier_near": 0.2819,
-          "mean_regret_eur_mwh": 3.98,
-          "saving_vs_day_mean_eur_mwh": 32.32
-        },
-        {
-          "model": "naive_similar_day.v1",
-          "horizon_days": 2,
-          "days_due": 7,
-          "days_scored": 7,
-          "hit_rate": 0.0,
-          "mean_p_cheapest": 0.19,
-          "brier_cheapest": 0.0685,
-          "near_rate": 0.429,
-          "mean_p_near": 0.486,
-          "brier_near": 0.2223,
-          "mean_regret_eur_mwh": 4.43,
-          "saving_vs_day_mean_eur_mwh": 31.87
-        },
-        {
-          "model": "naive_weekly.v1",
-          "horizon_days": 1,
-          "days_due": 7,
-          "days_scored": 7,
-          "hit_rate": 0.143,
-          "mean_p_cheapest": 0.217,
-          "brier_cheapest": 0.1827,
-          "near_rate": 0.714,
-          "mean_p_near": 0.591,
-          "brier_near": 0.1958,
-          "mean_regret_eur_mwh": 3.45,
-          "saving_vs_day_mean_eur_mwh": 32.84
+          "mean_p_near": 0.525,
+          "brier_near": 0.2208,
+          "mean_regret_eur_mwh": 4.12,
+          "saving_vs_day_mean_eur_mwh": 36.51
         },
         {
           "model": "naive_weekly.v1",
@@ -2825,13 +2825,13 @@
           "days_due": 7,
           "days_scored": 7,
           "hit_rate": 0.143,
-          "mean_p_cheapest": 0.217,
-          "brier_cheapest": 0.1815,
-          "near_rate": 0.714,
-          "mean_p_near": 0.592,
-          "brier_near": 0.1905,
-          "mean_regret_eur_mwh": 3.45,
-          "saving_vs_day_mean_eur_mwh": 32.84
+          "mean_p_cheapest": 0.208,
+          "brier_cheapest": 0.1787,
+          "near_rate": 0.571,
+          "mean_p_near": 0.527,
+          "brier_near": 0.2138,
+          "mean_regret_eur_mwh": 4.12,
+          "saving_vs_day_mean_eur_mwh": 36.51
         }
       ],
       "30d": [
@@ -2840,14 +2840,14 @@
           "horizon_days": 1,
           "days_due": 30,
           "days_scored": 30,
-          "hit_rate": 0.167,
-          "mean_p_cheapest": 0.207,
-          "brier_cheapest": 0.0941,
+          "hit_rate": 0.133,
+          "mean_p_cheapest": 0.19,
+          "brier_cheapest": 0.088,
           "near_rate": 0.733,
-          "mean_p_near": 0.668,
-          "brier_near": 0.2361,
-          "mean_regret_eur_mwh": 3.29,
-          "saving_vs_day_mean_eur_mwh": 62.19
+          "mean_p_near": 0.673,
+          "brier_near": 0.2332,
+          "mean_regret_eur_mwh": 3.3,
+          "saving_vs_day_mean_eur_mwh": 62.71
         },
         {
           "model": "gbm.v1",
@@ -2855,13 +2855,13 @@
           "days_due": 30,
           "days_scored": 30,
           "hit_rate": 0.067,
-          "mean_p_cheapest": 0.201,
-          "brier_cheapest": 0.074,
-          "near_rate": 0.633,
-          "mean_p_near": 0.667,
-          "brier_near": 0.2221,
-          "mean_regret_eur_mwh": 6.69,
-          "saving_vs_day_mean_eur_mwh": 58.79
+          "mean_p_cheapest": 0.212,
+          "brier_cheapest": 0.0803,
+          "near_rate": 0.667,
+          "mean_p_near": 0.68,
+          "brier_near": 0.2135,
+          "mean_regret_eur_mwh": 4.41,
+          "saving_vs_day_mean_eur_mwh": 61.6
         },
         {
           "model": "lear.v1",
@@ -2869,13 +2869,13 @@
           "days_due": 30,
           "days_scored": 30,
           "hit_rate": 0.1,
-          "mean_p_cheapest": 0.112,
-          "brier_cheapest": 0.1082,
-          "near_rate": 0.733,
-          "mean_p_near": 0.566,
-          "brier_near": 0.1889,
-          "mean_regret_eur_mwh": 11.0,
-          "saving_vs_day_mean_eur_mwh": 54.48
+          "mean_p_cheapest": 0.114,
+          "brier_cheapest": 0.1084,
+          "near_rate": 0.767,
+          "mean_p_near": 0.564,
+          "brier_near": 0.1824,
+          "mean_regret_eur_mwh": 9.94,
+          "saving_vs_day_mean_eur_mwh": 56.08
         },
         {
           "model": "lear.v1",
@@ -2883,13 +2883,13 @@
           "days_due": 30,
           "days_scored": 30,
           "hit_rate": 0.167,
-          "mean_p_cheapest": 0.138,
-          "brier_cheapest": 0.1856,
+          "mean_p_cheapest": 0.117,
+          "brier_cheapest": 0.1675,
           "near_rate": 0.767,
-          "mean_p_near": 0.632,
-          "brier_near": 0.1493,
-          "mean_regret_eur_mwh": 8.99,
-          "saving_vs_day_mean_eur_mwh": 56.49
+          "mean_p_near": 0.628,
+          "brier_near": 0.1435,
+          "mean_regret_eur_mwh": 8.02,
+          "saving_vs_day_mean_eur_mwh": 57.99
         },
         {
           "model": "naive_last_day.v1",
@@ -2897,13 +2897,13 @@
           "days_due": 30,
           "days_scored": 30,
           "hit_rate": 0.1,
-          "mean_p_cheapest": 0.167,
-          "brier_cheapest": 0.1164,
+          "mean_p_cheapest": 0.16,
+          "brier_cheapest": 0.1142,
           "near_rate": 0.567,
-          "mean_p_near": 0.48,
-          "brier_near": 0.2694,
-          "mean_regret_eur_mwh": 14.91,
-          "saving_vs_day_mean_eur_mwh": 50.57
+          "mean_p_near": 0.464,
+          "brier_near": 0.252,
+          "mean_regret_eur_mwh": 14.14,
+          "saving_vs_day_mean_eur_mwh": 51.87
         },
         {
           "model": "naive_last_day.v1",
@@ -2911,13 +2911,13 @@
           "days_due": 30,
           "days_scored": 30,
           "hit_rate": 0.067,
-          "mean_p_cheapest": 0.151,
+          "mean_p_cheapest": 0.152,
           "brier_cheapest": 0.098,
-          "near_rate": 0.533,
-          "mean_p_near": 0.425,
-          "brier_near": 0.2363,
-          "mean_regret_eur_mwh": 10.51,
-          "saving_vs_day_mean_eur_mwh": 54.97
+          "near_rate": 0.567,
+          "mean_p_near": 0.428,
+          "brier_near": 0.2525,
+          "mean_regret_eur_mwh": 8.23,
+          "saving_vs_day_mean_eur_mwh": 57.78
         },
         {
           "model": "naive_similar_day.v1",
@@ -2925,13 +2925,13 @@
           "days_due": 30,
           "days_scored": 30,
           "hit_rate": 0.1,
-          "mean_p_cheapest": 0.17,
-          "brier_cheapest": 0.1274,
+          "mean_p_cheapest": 0.164,
+          "brier_cheapest": 0.1256,
           "near_rate": 0.633,
-          "mean_p_near": 0.504,
-          "brier_near": 0.2606,
-          "mean_regret_eur_mwh": 10.67,
-          "saving_vs_day_mean_eur_mwh": 54.81
+          "mean_p_near": 0.49,
+          "brier_near": 0.2458,
+          "mean_regret_eur_mwh": 9.9,
+          "saving_vs_day_mean_eur_mwh": 56.11
         },
         {
           "model": "naive_similar_day.v1",
@@ -2941,323 +2941,323 @@
           "hit_rate": 0.1,
           "mean_p_cheapest": 0.173,
           "brier_cheapest": 0.1377,
-          "near_rate": 0.6,
-          "mean_p_near": 0.474,
-          "brier_near": 0.248,
-          "mean_regret_eur_mwh": 8.13,
-          "saving_vs_day_mean_eur_mwh": 57.36
+          "near_rate": 0.633,
+          "mean_p_near": 0.477,
+          "brier_near": 0.2593,
+          "mean_regret_eur_mwh": 5.84,
+          "saving_vs_day_mean_eur_mwh": 60.17
         },
         {
           "model": "naive_weekly.v1",
           "horizon_days": 1,
           "days_due": 30,
           "days_scored": 30,
-          "hit_rate": 0.133,
-          "mean_p_cheapest": 0.201,
-          "brier_cheapest": 0.1449,
-          "near_rate": 0.7,
-          "mean_p_near": 0.528,
+          "hit_rate": 0.1,
+          "mean_p_cheapest": 0.187,
+          "brier_cheapest": 0.138,
+          "near_rate": 0.667,
+          "mean_p_near": 0.524,
           "brier_near": 0.2178,
-          "mean_regret_eur_mwh": 6.71,
-          "saving_vs_day_mean_eur_mwh": 58.78
+          "mean_regret_eur_mwh": 6.98,
+          "saving_vs_day_mean_eur_mwh": 59.04
         },
         {
           "model": "naive_weekly.v1",
           "horizon_days": 2,
           "days_due": 30,
           "days_scored": 30,
-          "hit_rate": 0.133,
-          "mean_p_cheapest": 0.201,
-          "brier_cheapest": 0.144,
-          "near_rate": 0.7,
-          "mean_p_near": 0.528,
+          "hit_rate": 0.1,
+          "mean_p_cheapest": 0.187,
+          "brier_cheapest": 0.1375,
+          "near_rate": 0.667,
+          "mean_p_near": 0.523,
           "brier_near": 0.2148,
-          "mean_regret_eur_mwh": 6.71,
-          "saving_vs_day_mean_eur_mwh": 58.78
+          "mean_regret_eur_mwh": 6.98,
+          "saving_vs_day_mean_eur_mwh": 59.04
         }
       ],
       "90d": [
         {
           "model": "gbm.v1",
           "horizon_days": 1,
-          "days_due": 77,
-          "days_scored": 75,
-          "hit_rate": 0.173,
-          "mean_p_cheapest": 0.198,
-          "brier_cheapest": 0.1156,
-          "near_rate": 0.72,
-          "mean_p_near": 0.649,
-          "brier_near": 0.231,
-          "mean_regret_eur_mwh": 5.76,
-          "saving_vs_day_mean_eur_mwh": 56.47
+          "days_due": 78,
+          "days_scored": 76,
+          "hit_rate": 0.171,
+          "mean_p_cheapest": 0.196,
+          "brier_cheapest": 0.1141,
+          "near_rate": 0.724,
+          "mean_p_near": 0.65,
+          "brier_near": 0.2286,
+          "mean_regret_eur_mwh": 5.69,
+          "saving_vs_day_mean_eur_mwh": 56.54
         },
         {
           "model": "gbm.v1",
           "horizon_days": 2,
-          "days_due": 76,
-          "days_scored": 74,
-          "hit_rate": 0.081,
-          "mean_p_cheapest": 0.172,
-          "brier_cheapest": 0.0828,
-          "near_rate": 0.662,
-          "mean_p_near": 0.599,
-          "brier_near": 0.2295,
-          "mean_regret_eur_mwh": 6.63,
-          "saving_vs_day_mean_eur_mwh": 56.33
-        },
-        {
-          "model": "lear.v1",
-          "horizon_days": 1,
           "days_due": 77,
           "days_scored": 75,
-          "hit_rate": 0.12,
-          "mean_p_cheapest": 0.145,
-          "brier_cheapest": 0.1136,
-          "near_rate": 0.693,
-          "mean_p_near": 0.61,
-          "brier_near": 0.1961,
-          "mean_regret_eur_mwh": 9.52,
-          "saving_vs_day_mean_eur_mwh": 52.71
-        },
-        {
-          "model": "lear.v1",
-          "horizon_days": 2,
-          "days_due": 76,
-          "days_scored": 74,
-          "hit_rate": 0.135,
-          "mean_p_cheapest": 0.151,
-          "brier_cheapest": 0.1347,
-          "near_rate": 0.689,
-          "mean_p_near": 0.645,
-          "brier_near": 0.2049,
-          "mean_regret_eur_mwh": 11.58,
-          "saving_vs_day_mean_eur_mwh": 51.38
-        },
-        {
-          "model": "naive_last_day.v1",
-          "horizon_days": 1,
-          "days_due": 77,
-          "days_scored": 75,
-          "hit_rate": 0.053,
+          "hit_rate": 0.08,
           "mean_p_cheapest": 0.176,
-          "brier_cheapest": 0.0837,
-          "near_rate": 0.547,
-          "mean_p_near": 0.484,
-          "brier_near": 0.2672,
-          "mean_regret_eur_mwh": 15.75,
-          "saving_vs_day_mean_eur_mwh": 46.48
+          "brier_cheapest": 0.0844,
+          "near_rate": 0.667,
+          "mean_p_near": 0.603,
+          "brier_near": 0.2266,
+          "mean_regret_eur_mwh": 6.54,
+          "saving_vs_day_mean_eur_mwh": 56.41
+        },
+        {
+          "model": "lear.v1",
+          "horizon_days": 1,
+          "days_due": 78,
+          "days_scored": 76,
+          "hit_rate": 0.118,
+          "mean_p_cheapest": 0.144,
+          "brier_cheapest": 0.1122,
+          "near_rate": 0.697,
+          "mean_p_near": 0.609,
+          "brier_near": 0.196,
+          "mean_regret_eur_mwh": 9.44,
+          "saving_vs_day_mean_eur_mwh": 52.79
+        },
+        {
+          "model": "lear.v1",
+          "horizon_days": 2,
+          "days_due": 77,
+          "days_scored": 75,
+          "hit_rate": 0.133,
+          "mean_p_cheapest": 0.151,
+          "brier_cheapest": 0.1331,
+          "near_rate": 0.68,
+          "mean_p_near": 0.645,
+          "brier_near": 0.2084,
+          "mean_regret_eur_mwh": 11.5,
+          "saving_vs_day_mean_eur_mwh": 51.46
         },
         {
           "model": "naive_last_day.v1",
-          "horizon_days": 2,
-          "days_due": 76,
-          "days_scored": 74,
-          "hit_rate": 0.095,
-          "mean_p_cheapest": 0.167,
-          "brier_cheapest": 0.1054,
-          "near_rate": 0.554,
-          "mean_p_near": 0.449,
-          "brier_near": 0.2416,
-          "mean_regret_eur_mwh": 15.67,
-          "saving_vs_day_mean_eur_mwh": 47.29
-        },
-        {
-          "model": "naive_similar_day.v1",
           "horizon_days": 1,
-          "days_due": 77,
+          "days_due": 78,
           "days_scored": 76,
           "hit_rate": 0.053,
-          "mean_p_cheapest": 0.186,
-          "brier_cheapest": 0.0904,
-          "near_rate": 0.605,
-          "mean_p_near": 0.507,
-          "brier_near": 0.2817,
-          "mean_regret_eur_mwh": 13.36,
-          "saving_vs_day_mean_eur_mwh": 49.38
+          "mean_p_cheapest": 0.174,
+          "brier_cheapest": 0.0826,
+          "near_rate": 0.539,
+          "mean_p_near": 0.481,
+          "brier_near": 0.2648,
+          "mean_regret_eur_mwh": 15.69,
+          "saving_vs_day_mean_eur_mwh": 46.54
         },
         {
-          "model": "naive_similar_day.v1",
+          "model": "naive_last_day.v1",
           "horizon_days": 2,
-          "days_due": 76,
+          "days_due": 77,
           "days_scored": 75,
           "hit_rate": 0.093,
-          "mean_p_cheapest": 0.186,
-          "brier_cheapest": 0.1126,
-          "near_rate": 0.613,
-          "mean_p_near": 0.501,
-          "brier_near": 0.2517,
-          "mean_regret_eur_mwh": 12.52,
-          "saving_vs_day_mean_eur_mwh": 50.3
+          "mean_p_cheapest": 0.165,
+          "brier_cheapest": 0.104,
+          "near_rate": 0.56,
+          "mean_p_near": 0.447,
+          "brier_near": 0.2454,
+          "mean_regret_eur_mwh": 15.46,
+          "saving_vs_day_mean_eur_mwh": 47.49
+        },
+        {
+          "model": "naive_similar_day.v1",
+          "horizon_days": 1,
+          "days_due": 78,
+          "days_scored": 77,
+          "hit_rate": 0.052,
+          "mean_p_cheapest": 0.184,
+          "brier_cheapest": 0.0893,
+          "near_rate": 0.597,
+          "mean_p_near": 0.505,
+          "brier_near": 0.2795,
+          "mean_regret_eur_mwh": 13.34,
+          "saving_vs_day_mean_eur_mwh": 49.41
+        },
+        {
+          "model": "naive_similar_day.v1",
+          "horizon_days": 2,
+          "days_due": 77,
+          "days_scored": 76,
+          "hit_rate": 0.092,
+          "mean_p_cheapest": 0.184,
+          "brier_cheapest": 0.1111,
+          "near_rate": 0.618,
+          "mean_p_near": 0.499,
+          "brier_near": 0.2539,
+          "mean_regret_eur_mwh": 12.36,
+          "saving_vs_day_mean_eur_mwh": 50.46
         },
         {
           "model": "naive_weekly.v1",
           "horizon_days": 1,
-          "days_due": 77,
-          "days_scored": 76,
-          "hit_rate": 0.053,
-          "mean_p_cheapest": 0.201,
-          "brier_cheapest": 0.0956,
-          "near_rate": 0.618,
-          "mean_p_near": 0.511,
-          "brier_near": 0.2442,
-          "mean_regret_eur_mwh": 10.25,
-          "saving_vs_day_mean_eur_mwh": 52.49
+          "days_due": 78,
+          "days_scored": 77,
+          "hit_rate": 0.052,
+          "mean_p_cheapest": 0.199,
+          "brier_cheapest": 0.0945,
+          "near_rate": 0.61,
+          "mean_p_near": 0.51,
+          "brier_near": 0.2434,
+          "mean_regret_eur_mwh": 10.22,
+          "saving_vs_day_mean_eur_mwh": 52.52
         },
         {
           "model": "naive_weekly.v1",
           "horizon_days": 2,
-          "days_due": 76,
-          "days_scored": 75,
+          "days_due": 77,
+          "days_scored": 76,
           "hit_rate": 0.053,
-          "mean_p_cheapest": 0.195,
-          "brier_cheapest": 0.0909,
-          "near_rate": 0.613,
-          "mean_p_near": 0.506,
-          "brier_near": 0.2455,
-          "mean_regret_eur_mwh": 10.38,
-          "saving_vs_day_mean_eur_mwh": 52.44
+          "mean_p_cheapest": 0.194,
+          "brier_cheapest": 0.0898,
+          "near_rate": 0.605,
+          "mean_p_near": 0.505,
+          "brier_near": 0.2446,
+          "mean_regret_eur_mwh": 10.35,
+          "saving_vs_day_mean_eur_mwh": 52.47
         }
       ],
       "all": [
         {
           "model": "gbm.v1",
           "horizon_days": 1,
-          "days_due": 77,
-          "days_scored": 75,
-          "hit_rate": 0.173,
-          "mean_p_cheapest": 0.198,
-          "brier_cheapest": 0.1156,
-          "near_rate": 0.72,
-          "mean_p_near": 0.649,
-          "brier_near": 0.231,
-          "mean_regret_eur_mwh": 5.76,
-          "saving_vs_day_mean_eur_mwh": 56.47
+          "days_due": 78,
+          "days_scored": 76,
+          "hit_rate": 0.171,
+          "mean_p_cheapest": 0.196,
+          "brier_cheapest": 0.1141,
+          "near_rate": 0.724,
+          "mean_p_near": 0.65,
+          "brier_near": 0.2286,
+          "mean_regret_eur_mwh": 5.69,
+          "saving_vs_day_mean_eur_mwh": 56.54
         },
         {
           "model": "gbm.v1",
           "horizon_days": 2,
-          "days_due": 76,
-          "days_scored": 74,
-          "hit_rate": 0.081,
-          "mean_p_cheapest": 0.172,
-          "brier_cheapest": 0.0828,
-          "near_rate": 0.662,
-          "mean_p_near": 0.599,
-          "brier_near": 0.2295,
-          "mean_regret_eur_mwh": 6.63,
-          "saving_vs_day_mean_eur_mwh": 56.33
-        },
-        {
-          "model": "lear.v1",
-          "horizon_days": 1,
           "days_due": 77,
           "days_scored": 75,
-          "hit_rate": 0.12,
-          "mean_p_cheapest": 0.145,
-          "brier_cheapest": 0.1136,
-          "near_rate": 0.693,
-          "mean_p_near": 0.61,
-          "brier_near": 0.1961,
-          "mean_regret_eur_mwh": 9.52,
-          "saving_vs_day_mean_eur_mwh": 52.71
-        },
-        {
-          "model": "lear.v1",
-          "horizon_days": 2,
-          "days_due": 76,
-          "days_scored": 74,
-          "hit_rate": 0.135,
-          "mean_p_cheapest": 0.151,
-          "brier_cheapest": 0.1347,
-          "near_rate": 0.689,
-          "mean_p_near": 0.645,
-          "brier_near": 0.2049,
-          "mean_regret_eur_mwh": 11.58,
-          "saving_vs_day_mean_eur_mwh": 51.38
-        },
-        {
-          "model": "naive_last_day.v1",
-          "horizon_days": 1,
-          "days_due": 77,
-          "days_scored": 75,
-          "hit_rate": 0.053,
+          "hit_rate": 0.08,
           "mean_p_cheapest": 0.176,
-          "brier_cheapest": 0.0837,
-          "near_rate": 0.547,
-          "mean_p_near": 0.484,
-          "brier_near": 0.2672,
-          "mean_regret_eur_mwh": 15.75,
-          "saving_vs_day_mean_eur_mwh": 46.48
+          "brier_cheapest": 0.0844,
+          "near_rate": 0.667,
+          "mean_p_near": 0.603,
+          "brier_near": 0.2266,
+          "mean_regret_eur_mwh": 6.54,
+          "saving_vs_day_mean_eur_mwh": 56.41
+        },
+        {
+          "model": "lear.v1",
+          "horizon_days": 1,
+          "days_due": 78,
+          "days_scored": 76,
+          "hit_rate": 0.118,
+          "mean_p_cheapest": 0.144,
+          "brier_cheapest": 0.1122,
+          "near_rate": 0.697,
+          "mean_p_near": 0.609,
+          "brier_near": 0.196,
+          "mean_regret_eur_mwh": 9.44,
+          "saving_vs_day_mean_eur_mwh": 52.79
+        },
+        {
+          "model": "lear.v1",
+          "horizon_days": 2,
+          "days_due": 77,
+          "days_scored": 75,
+          "hit_rate": 0.133,
+          "mean_p_cheapest": 0.151,
+          "brier_cheapest": 0.1331,
+          "near_rate": 0.68,
+          "mean_p_near": 0.645,
+          "brier_near": 0.2084,
+          "mean_regret_eur_mwh": 11.5,
+          "saving_vs_day_mean_eur_mwh": 51.46
         },
         {
           "model": "naive_last_day.v1",
-          "horizon_days": 2,
-          "days_due": 76,
-          "days_scored": 74,
-          "hit_rate": 0.095,
-          "mean_p_cheapest": 0.167,
-          "brier_cheapest": 0.1054,
-          "near_rate": 0.554,
-          "mean_p_near": 0.449,
-          "brier_near": 0.2416,
-          "mean_regret_eur_mwh": 15.67,
-          "saving_vs_day_mean_eur_mwh": 47.29
-        },
-        {
-          "model": "naive_similar_day.v1",
           "horizon_days": 1,
-          "days_due": 77,
+          "days_due": 78,
           "days_scored": 76,
           "hit_rate": 0.053,
-          "mean_p_cheapest": 0.186,
-          "brier_cheapest": 0.0904,
-          "near_rate": 0.605,
-          "mean_p_near": 0.507,
-          "brier_near": 0.2817,
-          "mean_regret_eur_mwh": 13.36,
-          "saving_vs_day_mean_eur_mwh": 49.38
+          "mean_p_cheapest": 0.174,
+          "brier_cheapest": 0.0826,
+          "near_rate": 0.539,
+          "mean_p_near": 0.481,
+          "brier_near": 0.2648,
+          "mean_regret_eur_mwh": 15.69,
+          "saving_vs_day_mean_eur_mwh": 46.54
         },
         {
-          "model": "naive_similar_day.v1",
+          "model": "naive_last_day.v1",
           "horizon_days": 2,
-          "days_due": 76,
+          "days_due": 77,
           "days_scored": 75,
           "hit_rate": 0.093,
-          "mean_p_cheapest": 0.186,
-          "brier_cheapest": 0.1126,
-          "near_rate": 0.613,
-          "mean_p_near": 0.501,
-          "brier_near": 0.2517,
-          "mean_regret_eur_mwh": 12.52,
-          "saving_vs_day_mean_eur_mwh": 50.3
+          "mean_p_cheapest": 0.165,
+          "brier_cheapest": 0.104,
+          "near_rate": 0.56,
+          "mean_p_near": 0.447,
+          "brier_near": 0.2454,
+          "mean_regret_eur_mwh": 15.46,
+          "saving_vs_day_mean_eur_mwh": 47.49
+        },
+        {
+          "model": "naive_similar_day.v1",
+          "horizon_days": 1,
+          "days_due": 78,
+          "days_scored": 77,
+          "hit_rate": 0.052,
+          "mean_p_cheapest": 0.184,
+          "brier_cheapest": 0.0893,
+          "near_rate": 0.597,
+          "mean_p_near": 0.505,
+          "brier_near": 0.2795,
+          "mean_regret_eur_mwh": 13.34,
+          "saving_vs_day_mean_eur_mwh": 49.41
+        },
+        {
+          "model": "naive_similar_day.v1",
+          "horizon_days": 2,
+          "days_due": 77,
+          "days_scored": 76,
+          "hit_rate": 0.092,
+          "mean_p_cheapest": 0.184,
+          "brier_cheapest": 0.1111,
+          "near_rate": 0.618,
+          "mean_p_near": 0.499,
+          "brier_near": 0.2539,
+          "mean_regret_eur_mwh": 12.36,
+          "saving_vs_day_mean_eur_mwh": 50.46
         },
         {
           "model": "naive_weekly.v1",
           "horizon_days": 1,
-          "days_due": 77,
-          "days_scored": 76,
-          "hit_rate": 0.053,
-          "mean_p_cheapest": 0.201,
-          "brier_cheapest": 0.0956,
-          "near_rate": 0.618,
-          "mean_p_near": 0.511,
-          "brier_near": 0.2442,
-          "mean_regret_eur_mwh": 10.25,
-          "saving_vs_day_mean_eur_mwh": 52.49
+          "days_due": 78,
+          "days_scored": 77,
+          "hit_rate": 0.052,
+          "mean_p_cheapest": 0.199,
+          "brier_cheapest": 0.0945,
+          "near_rate": 0.61,
+          "mean_p_near": 0.51,
+          "brier_near": 0.2434,
+          "mean_regret_eur_mwh": 10.22,
+          "saving_vs_day_mean_eur_mwh": 52.52
         },
         {
           "model": "naive_weekly.v1",
           "horizon_days": 2,
-          "days_due": 76,
-          "days_scored": 75,
+          "days_due": 77,
+          "days_scored": 76,
           "hit_rate": 0.053,
-          "mean_p_cheapest": 0.195,
-          "brier_cheapest": 0.0909,
-          "near_rate": 0.613,
-          "mean_p_near": 0.506,
-          "brier_near": 0.2455,
-          "mean_regret_eur_mwh": 10.38,
-          "saving_vs_day_mean_eur_mwh": 52.44
+          "mean_p_cheapest": 0.194,
+          "brier_cheapest": 0.0898,
+          "near_rate": 0.605,
+          "mean_p_near": 0.505,
+          "brier_near": 0.2446,
+          "mean_regret_eur_mwh": 10.35,
+          "saving_vs_day_mean_eur_mwh": 52.47
         }
       ]
     }
