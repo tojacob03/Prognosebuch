@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "model": "gbm",
+  "model_version": "1",
+  "model_description": "Gradient boosting with quantile loss (P10/P50/P90) on Open-Meteo weather forecasts (lead h+1 days), lagged prices and calendar; re-estimated weekly.",
+  "issue_date": "2026-12-19",
+  "issued_at_utc": "2026-12-19T07:55:26+00:00",
+  "issued_at_local": "2026-12-19T08:55:26+01:00",
+  "target_dates": [
+    "2026-12-20",
+    "2026-12-21"
+  ],
+  "n_rows": 192,
+  "data_cutoffs": {
+    "smard:4169:DE-LU:quarterhour": {
+      "description": "Day-ahead price DE-LU (EUR/MWh)",
+      "fetched_at_utc": "2026-12-19T07:55:26+00:00",
+      "information_cutoff_utc": "2026-12-19T23:00:00+00:00",
+      "last_value_used_utc": "2026-12-19T22:45:00+00:00",
+      "last_value_available_utc": "2026-12-18T22:45:00+00:00",
+      "first_value_used_utc": "2022-12-31T23:00:00+00:00",
+      "n_values_used": 139104,
+      "archive_last_value_utc": "2026-12-18T22:45:00+00:00",
+      "attribution": "Bundesnetzagentur | SMARD.de"
+    },
+    "energy-charts:price:DE-LU": {
+      "description": "Fallback for quarter-hours missing on SMARD (same series, republished by Energy-Charts); used only where SMARD had no value",
+      "fetched_at_utc": "2026-12-19T07:55:26+00:00",
+      "filled_values": 96,
+      "filled_days_local": [
+        "2026-12-19"
+      ],
+      "error": null,
+      "attribution": "Bundesnetzagentur | SMARD.de, via Energy-Charts (Fraunhofer ISE)"
+    },
+    "open-meteo:icon_seamless:previous-runs": {
+      "description": "Weather forecasts (wind, solar, temperature), aggregated over 12 points; D+1 uses lead 2 days, D+2 lead 3 days",
+      "fetched_at_utc": "2026-12-19T07:55:26+00:00",
+      "information_cutoff_utc": "2026-12-19T07:45:00+00:00",
+      "last_available_at_utc": "2026-12-19T07:00:00+00:00",
+      "lead_2_days_last_valid_utc": "2026-12-21T01:00:00+00:00",
+      "lead_3_days_last_valid_utc": "2026-12-21T23:00:00+00:00",
+      "n_values_used": 49754,
+      "attribution": "Weather data by Open-Meteo.com (CC BY 4.0)"
+    }
+  },
+  "package_version": "0.1.0",
+  "code_commit": "8314e291806ca945fc7a915ccf974bce60d979c9",
+  "workflow_run_url": "https://github.com/tojacob03/Prognosebuch/actions/runs/50462293195",
+  "parquet_sha256": "dd89d4ecd250e9639f021ea897ed24310c5f28460d09d8c48b0c7d1be64346ea",
+  "cheapest_windows": {
+    "method": "scenario-errors.v1",
+    "window_hours": 3,
+    "near_eur_mwh": 5.0,
+    "by_target": {
+      "2026-12-20": {
+        "start_utc": "2026-12-20T02:30:00+00:00",
+        "end_utc": "2026-12-20T05:30:00+00:00",
+        "start_local": "2026-12-20T03:30:00+01:00",
+        "end_local": "2026-12-20T06:30:00+01:00",
+        "expected_mean_eur_mwh": 123.16,
+        "day_mean_eur_mwh": 143.07,
+        "p_cheapest": 0.067,
+        "p_near": 0.417,
+        "n_scenarios": 60,
+        "most_likely": [
+          {
+            "start_utc": "2026-12-20T02:15:00+00:00",
+            "end_utc": "2026-12-20T05:15:00+00:00",
+            "start_local": "2026-12-20T03:15:00+01:00",
+            "end_local": "2026-12-20T06:15:00+01:00",
+            "p_cheapest": 0.117
+          },
+          {
+            "start_utc": "2026-12-20T09:00:00+00:00",
+            "end_utc": "2026-12-20T12:00:00+00:00",
+            "start_local": "2026-12-20T10:00:00+01:00",
+            "end_local": "2026-12-20T13:00:00+01:00",
+            "p_cheapest": 0.083
+          },
+          {
+            "start_utc": "2026-12-20T02:30:00+00:00",
+            "end_utc": "2026-12-20T05:30:00+00:00",
+            "start_local": "2026-12-20T03:30:00+01:00",
+            "end_local": "2026-12-20T06:30:00+01:00",
+            "p_cheapest": 0.067
+          }
+        ]
+      },
+      "2026-12-21": {
+        "start_utc": "2026-12-21T00:45:00+00:00",
+        "end_utc": "2026-12-21T03:45:00+00:00",
+        "start_local": "2026-12-21T01:45:00+01:00",
+        "end_local": "2026-12-21T04:45:00+01:00",
+        "expected_mean_eur_mwh": 148.81,
+        "day_mean_eur_mwh": 197.81,
+        "p_cheapest": 0.183,
+        "p_near": 0.783,
+        "n_scenarios": 60,
+        "most_likely": [
+          {
+            "start_utc": "2026-12-21T01:00:00+00:00",
+            "end_utc": "2026-12-21T04:00:00+00:00",
+            "start_local": "2026-12-21T02:00:00+01:00",
+            "end_local": "2026-12-21T05:00:00+01:00",
+            "p_cheapest": 0.3
+          },
+          {
+            "start_utc": "2026-12-21T00:45:00+00:00",
+            "end_utc": "2026-12-21T03:45:00+00:00",
+            "start_local": "2026-12-21T01:45:00+01:00",
+            "end_local": "2026-12-21T04:45:00+01:00",
+            "p_cheapest": 0.183
+          },
+          {
+            "start_utc": "2026-12-20T23:00:00+00:00",
+            "end_utc": "2026-12-21T02:00:00+00:00",
+            "start_local": "2026-12-21T00:00:00+01:00",
+            "end_local": "2026-12-21T03:00:00+01:00",
+            "p_cheapest": 0.183
+          }
+        ]
+      }
+    }
+  }
+}
